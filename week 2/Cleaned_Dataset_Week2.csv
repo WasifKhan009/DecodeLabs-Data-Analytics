@@ -1,0 +1,1201 @@
+OrderID,Date,CustomerID,Product,Quantity,UnitPrice,ShippingAddress,PaymentMethod,TrackingNumber,Status
+ORD20000-0C72649,2023-01,Unknown,Monitor,5,570.62,928 Main Road,Debit Card,TRK37947,Shipped
+ORD20000-2C75739,2024-08,Unknown,Phone,2,151.35,823 Main Road,Online,TRK91186,Shipped
+ORD20000-2C81728,2024-02,Unknown,Tablet,5,550.68,512 Main Road,Unknown,TRK42903,Cancelled
+ORD20000-1C33540,2023-10,Unknown,Chair,1,273.19,275 Main Road,Debit Card,TRK62788,Returned
+ORD20000-0C81840,2025-05,Unknown,Printer,4,626.01,668 Main Road,Online,TRK29241,Delivered
+ORD20000-2C37249,2023-10,Unknown,Phone,2,245.86,934 Main Road,Unknown,TRK72976,Shipped
+ORD20000-1C83492,2025-06,Unknown,Laptop,1,664.42,986 Main Road,Gift Card,TRK96417,Returned
+ORD20000-1C41460,2023-05,Unknown,Monitor,5,149.55,706 Main Road,Cash,TRK78809,Shipped
+ORD20000-0C26817,2025-04,Unknown,Phone,2,134.28,904 Main Road,Gift Card,TRK61042,Cancelled
+ORD20000-2C31946,2023-11,Unknown,Desk,4,509.38,102 Main Road,Unknown,TRK33478,Shipped
+ORD2000 -2C43443,2023-12,Unknown,Tablet,5,625.97,333 Main Road,Unknown,TRK98859,Returned
+ORD2000 -1C93861,2024-02,Unknown,Monitor,3,49.14,831 Main Road,Online,TRK48234,Returned
+ORD2000 -1C38785,2024-10,Unknown,Monitor,2,180.5,179 Main Road,Debit Card,TRK20419,Pending
+ORD2000 -3C88348,2023-08,Unknown,Laptop,3,201.49,903 Main Road,Unknown,TRK81913,Returned
+ORD2000 -2C98474,2023-03,Unknown,Tablet,2,393.33,980 Main Road,Debit Card,TRK79186,Pending
+ORD2000 -1C39416,2023-07,Unknown,Printer,1,473.96,942 Main Road,Cash,TRK54930,Delivered
+ORD2000 -2C28976,2023-01,Unknown,Printer,2,533.81,914 Main Road,Unknown,TRK13194,Pending
+ORD2000 -0C60672,2024-03,Unknown,Tablet,1,423.4,382 Main Road,Debit Card,TRK11972,Shipped
+ORD2000 -2C84329,2025-03,Unknown,Desk,1,431.44,891 Main Road,Gift Card,TRK65191,Pending
+ORD2000 -2C14552,2023-01,Unknown,Monitor,5,0.0,273 Main Road,Cash,TRK59101,Returned
+ORD2000 -0C54829,2023-05,Unknown,Chair,5,62.51,587 Main Road,Cash,TRK16718,Pending
+ORD2000 -1C99023,2024-11,Unknown,Monitor,4,342.95,569 Main Road,Cash,TRK52646,Delivered
+ORD2000 -2C34416,2023-01,Unknown,Monitor,2,49.62,633 Main Road,Online,TRK75937,Pending
+ORD2000 -0C42372,2025-04,Unknown,Phone,4,273.25,755 Main Road,Debit Card,TRK36168,Cancelled
+ORD2000 -3C17470,2024-10,Unknown,Laptop,2,230.95,956 Main Road,Online,TRK28775,Delivered
+ORD2000 -2C42577,2024-07,Unknown,Monitor,1,399.98,709 Main Road,Debit Card,TRK69423,Delivered
+ORD2000 -0C21944,2024-03,Unknown,Laptop,5,59.55,296 Main Road,Online,TRK80276,Delivered
+ORD2000 -2C97593,2024-02,Unknown,Printer,1,472.74,881 Main Road,Online,TRK89117,Shipped
+ORD2000 -2C59823,2023-11,Unknown,Phone,4,160.07,568 Main Road,Online,TRK65895,Pending
+ORD2000 -2C33260,2024-09,Unknown,Desk,3,423.53,930 Main Road,Credit CarD,TRK59744,Delivered
+ORD2000 -2C44267,2025-03,Unknown,Monitor,2,426.7,895 Main Road,Online,TRK54751,Pending
+ORD2000 -3C26445,2023-06,Unknown,Chair,3,500.08,996 Main Road,Debit Card,TRK31229,Returned
+ORD2000 -0C12388,2023-05,Unknown,Tablet,5,536.72,830 Main Road,Cash,TRK99261,Delivered
+ORD2000 -0C52184,2023-06,Unknown,Chair,1,162.77,912 Main Road,Online,TRK73312,Cancelled
+ORD2000 -0C67195,2023-01,Unknown,Chair,4,576.52,926 Main Road,Unknown,TRK55467,Pending
+ORD2000 -0C50304,2024-12,Unknown,Monitor,2,465.15,128 Main Road,Online,TRK46850,Shipped
+ORD2000 -0C59337,2025-05,Unknown,Laptop,2,534.43,465 Main Road,Debit Card,TRK50961,Pending
+ORD2000 -1C10054,2024-10,Unknown,Laptop,2,76.74,409 Main Road,Cash,TRK94005,Returned
+ORD2000 -1C15924,2024-12,Unknown,Laptop,1,245.89,549 Main Road,Debit Card,TRK14835,Delivered
+ORD2000 -2C96664,2025-02,Unknown,Printer,3,256.46,666 Main Road,Credit CarD,TRK85508,Delivered
+ORD20004-2C84766,2023-08,Unknown,Desk,2,344.02,267 Main Road,Online,TRK78967,Delivered
+ORD20004-0C20212,2023-12,Unknown,Monitor,3,611.45,657 Main Road,Gift Card,TRK69733,Pending
+ORD20004-0C28712,2024-05,Unknown,Printer,2,151.66,980 Main Road,Cash,TRK40772,Cancelled
+ORD20004-1C60572,2023-12,Unknown,Chair,3,499.21,871 Main Road,Online,TRK20351,Cancelled
+ORD20004-2C73225,2025-04,Unknown,Phone,2,550.18,996 Main Road,Gift Card,TRK73848,Returned
+ORD20004-1C17388,2024-02,Unknown,Chair,1,317.25,157 Main Road,Debit Card,TRK47077,Returned
+ORD20004-2C43212,2024-06,Unknown,Monitor,4,550.14,223 Main Road,Debit Card,TRK25100,Pending
+ORD20004-1C38134,2023-07,Unknown,Desk,2,209.94,323 Main Road,Unknown,TRK42450,Returned
+ORD20004-2C12408,2023-08,Unknown,Monitor,2,80.77,464 Main Road,Debit Card,TRK38938,Shipped
+ORD20004-0C11985,2023-10,Unknown,Printer,1,30.44,633 Main Road,Unknown,TRK53272,Shipped
+ORD2000 -3C96494,2023-07,Unknown,Tablet,1,179.22,446 Main Road,Online,TRK14675,Cancelled
+ORD2000 -3C36778,2024-12,Unknown,Tablet,1,388.33,434 Main Road,Cash,TRK67610,Returned
+ORD2000 -0C30513,2024-09,Unknown,Tablet,1,586.44,232 Main Road,Online,TRK64320,Returned
+ORD2000 -1C67551,2024-05,Unknown,Phone,4,488.78,512 Main Road,Online,TRK94992,Returned
+ORD2000 -2C48120,2025-03,Unknown,Chair,1,280.25,623 Main Road,Online,TRK11014,Pending
+ORD2000 -2C95984,2025-06,Unknown,Printer,3,344.4,565 Main Road,Online,TRK67434,Cancelled
+ORD2000 -2C54298,2023-05,Unknown,Tablet,3,479.21,566 Main Road,Cash,TRK62902,Cancelled
+ORD2000 -2C88036,2023-01,Unknown,Printer,5,314.27,842 Main Road,Cash,TRK52470,Returned
+ORD2000 -1C60190,2023-01,Unknown,Phone,4,474.69,202 Main Road,Gift Card,TRK70857,Cancelled
+ORD2000 -1C97603,2024-09,Unknown,Chair,4,593.27,811 Main Road,Online,TRK47055,Shipped
+ORD2000 -2C39256,2024-08,Unknown,Desk,1,417.1,634 Main Road,Debit Card,TRK23412,Returned
+ORD2000 -2C61618,2024-03,Unknown,Desk,4,122.2,104 Main Road,Cash,TRK43458,Delivered
+ORD2000 -2C36497,2023-08,Unknown,Desk,2,43.15,691 Main Road,Debit Card,TRK12102,Pending
+ORD2000 -0C96695,2025-02,Unknown,Chair,1,564.86,813 Main Road,Debit Card,TRK64283,Shipped
+ORD2000 -2C49720,2025-06,Unknown,Printer,3,130.61,752 Main Road,Debit Card,TRK55785,Cancelled
+ORD2000 -3C97735,2023-12,Unknown,Monitor,5,81.7,385 Main Road,Credit CarD,TRK13743,Delivered
+ORD2000 -1C18104,2024-11,Unknown,Chair,5,127.18,715 Main Road,Cash,TRK15488,Cancelled
+ORD2000 -0C25587,2024-12,Unknown,Printer,4,12.1,440 Main Road,Debit Card,TRK55105,Cancelled
+ORD2000 -1C41598,2023-12,Unknown,Chair,3,490.92,709 Main Road,Unknown,TRK81665,Pending
+ORD2000 -1C43338,2023-05,Unknown,Monitor,3,478.65,552 Main Road,Online,TRK35241,Shipped
+ORD2000 -2C25123,2023-05,Unknown,Desk,1,629.21,384 Main Road,Gift Card,TRK27812,Pending
+ORD2000 -1C37454,2025-06,Unknown,Monitor,3,434.45,923 Main Road,Unknown,TRK28252,Pending
+ORD2000 -2C19451,2024-12,Unknown,Tablet,4,589.44,942 Main Road,Gift Card,TRK87787,Returned
+ORD2000 -0C17269,2023-05,Unknown,Monitor,4,433.45,129 Main Road,Gift Card,TRK79608,Cancelled
+ORD2000 -2C25382,2023-06,Unknown,Phone,5,90.87,622 Main Road,Cash,TRK64691,Pending
+ORD2000 -2C80651,2023-09,Unknown,Tablet,3,398.17,917 Main Road,Debit Card,TRK14846,Delivered
+ORD2000 -3C58638,2024-03,Unknown,Laptop,4,382.88,239 Main Road,Cash,TRK38224,Cancelled
+ORD2000 -2C50121,2024-05,Unknown,Phone,1,583.18,348 Main Road,Unknown,TRK79810,Returned
+ORD2000 -0C32029,2024-08,Unknown,Printer,4,175.36,146 Main Road,Debit Card,TRK68535,Delivered
+ORD2000 -1C76700,2025-03,Unknown,Tablet,2,311.91,103 Main Road,Online,TRK13036,Shipped
+ORD20008-2C29041,2023-06,Unknown,Phone,3,589.56,591 Main Road,Online,TRK28840,Returned
+ORD20008-0C29314,2023-06,Unknown,Monitor,2,394.3,496 Main Road,Cash,TRK59876,Shipped
+ORD20008-0C65799,2024-01,Unknown,Tablet,4,565.2,971 Main Road,Debit Card,TRK66906,Shipped
+ORD20008-2C15681,2023-08,Unknown,Laptop,4,540.41,989 Main Road,Unknown,TRK75112,Cancelled
+ORD20008-2C64160,2023-08,Unknown,Monitor,2,165.49,967 Main Road,Online,TRK34121,Shipped
+ORD20008-0C14553,2024-09,Unknown,Tablet,3,146.73,768 Main Road,Cash,TRK93538,Delivered
+ORD20008-1C88205,2024-06,Unknown,Printer,5,643.03,447 Main Road,Online,TRK93504,Cancelled
+ORD20008-1C91245,2024-10,Unknown,Tablet,3,225.11,915 Main Road,Cash,TRK46976,Shipped
+ORD20008-0C75439,2025-06,Unknown,Desk,3,114.81,318 Main Road,Gift Card,TRK19831,Cancelled
+ORD20008-2C17181,2025-02,Unknown,Printer,5,455.33,291 Main Road,Unknown,TRK78912,Cancelled
+ORD20009-1C36540,2023-09,Unknown,Chair,4,182.08,611 Main Road,Gift Card,TRK35828,Delivered
+ORD20009-1C98216,2023-03,Unknown,Laptop,5,492.75,196 Main Road,Cash,TRK40986,Shipped
+ORD20009-1C29568,2024-06,Unknown,Printer,4,48.61,203 Main Road,Online,TRK46531,Shipped
+ORD20009-1C97262,2023-01,Unknown,Desk,4,431.01,837 Main Road,Unknown,TRK65990,Returned
+ORD20009-1C79821,2023-02,Unknown,Chair,1,531.18,781 Main Road,Gift Card,TRK12780,Returned
+ORD20009-2C76761,2023-03,Unknown,Printer,4,117.51,839 Main Road,Debit Card,TRK60179,Returned
+ORD20009-0C93007,2024-06,Unknown,Phone,2,232.83,103 Main Road,Gift Card,TRK85696,Delivered
+ORD20009-2C15624,2025-01,Unknown,Tablet,5,619.52,922 Main Road,Debit Card,TRK40621,Pending
+ORD20009-1C70921,2023-01,Unknown,Printer,2,228.54,533 Main Road,Debit Card,TRK54983,Pending
+ORD20009-1C30477,2025-04,Unknown,Printer,1,201.58,717 Main Road,Debit Card,TRK51829,Cancelled
+ORD20010-1C74866,2023-02,Unknown,Phone,3,664.79,743 Main Road,Online,TRK53783,Delivered
+ORD20010-2C15283,2023-11,Unknown,Printer,1,381.02,152 Main Road,Cash,TRK19286,Shipped
+ORD20010-0C18037,2023-03,Unknown,Laptop,2,70.34,944 Main Road,Gift Card,TRK47362,Cancelled
+ORD20010-2C62656,2025-01,Unknown,Phone,4,218.43,514 Main Road,Unknown,TRK86296,Cancelled
+ORD20010-3C65744,2024-07,Unknown,Phone,1,582.04,647 Main Road,Gift Card,TRK39906,Delivered
+ORD20010-2C72290,2024-10,Unknown,Printer,3,185.4,810 Main Road,Gift Card,TRK68792,Cancelled
+ORD20010-0C73514,2023-09,Unknown,Desk,3,465.05,126 Main Road,Unknown,TRK96777,Cancelled
+ORD20010-2C16775,2023-03,Unknown,Printer,5,670.75,848 Main Road,Gift Card,TRK34392,Shipped
+ORD20010-2C33099,2024-12,Unknown,Laptop,5,48.38,522 Main Road,Gift Card,TRK28522,Delivered
+ORD20010-1C51157,2023-09,Unknown,Desk,3,592.87,131 Main Road,Gift Card,TRK18674,Shipped
+ORD2001 -2C74562,2024-04,Unknown,Tablet,1,220.77,388 Main Road,Gift Card,TRK32062,Pending
+ORD2001 -0C95271,2025-05,Unknown,Desk,3,309.22,620 Main Road,Online,TRK74904,Cancelled
+ORD2001 -0C81366,2023-01,Unknown,Monitor,1,410.6,423 Main Road,Online,TRK17062,Cancelled
+ORD2001 -1C65905,2024-01,Unknown,Laptop,5,190.08,605 Main Road,Cash,TRK73954,Shipped
+ORD2001 -2C77272,2025-01,Unknown,Monitor,5,498.48,115 Main Road,Online,TRK29708,Pending
+ORD2001 -2C32580,2023-11,Unknown,Phone,5,374.99,122 Main Road,Online,TRK23670,Shipped
+ORD2001 -1C47761,2023-03,Unknown,Printer,4,291.35,109 Main Road,Unknown,TRK66669,Cancelled
+ORD2001 -0C49187,2023-03,Unknown,Tablet,1,535.5,593 Main Road,Gift Card,TRK81888,Cancelled
+ORD2001 -0C27898,2023-10,Unknown,Printer,5,502.71,807 Main Road,Gift Card,TRK61957,Shipped
+ORD2001 -1C14683,2025-06,Unknown,Desk,2,534.67,187 Main Road,Debit Card,TRK47373,Shipped
+ORD2001 -1C58108,2023-04,Unknown,Tablet,4,629.34,986 Main Road,Cash,TRK66218,Cancelled
+ORD2001 -3C89822,2023-11,Unknown,Desk,1,410.78,673 Main Road,Cash,TRK24138,Cancelled
+ORD2001 -1C96787,2024-04,Unknown,Laptop,2,533.02,588 Main Road,Gift Card,TRK30422,Shipped
+ORD2001 -0C86064,2023-07,Unknown,Desk,3,278.04,727 Main Road,Online,TRK62182,Delivered
+ORD2001 -2C97148,2024-07,Unknown,Printer,4,283.79,563 Main Road,Online,TRK85321,Pending
+ORD2001 -0C91099,2024-11,Unknown,Phone,2,512.65,758 Main Road,Unknown,TRK81846,Shipped
+ORD2001 -0C55606,2025-05,Unknown,Desk,4,275.5,353 Main Road,Gift Card,TRK68250,Shipped
+ORD2001 -1C71486,2023-08,Unknown,Desk,3,469.32,365 Main Road,Debit Card,TRK73929,Shipped
+ORD2001 -1C86408,2023-02,Unknown,Tablet,4,21.07,244 Main Road,Gift Card,TRK41432,Delivered
+ORD2001 -2C52751,2023-10,Unknown,Laptop,4,263.93,427 Main Road,Debit Card,TRK72481,Shipped
+ORD2001 -2C29059,2025-01,Unknown,Desk,3,501.3,513 Main Road,Online,TRK88360,Cancelled
+ORD2001 -0C72862,2023-01,Unknown,Tablet,1,84.8,606 Main Road,Gift Card,TRK51648,Pending
+ORD2001 -2C96257,2023-03,Unknown,Tablet,4,450.75,583 Main Road,Unknown,TRK13137,Shipped
+ORD2001 -2C87432,2025-06,Unknown,Chair,4,302.05,636 Main Road,Debit Card,TRK68969,Cancelled
+ORD2001 -2C16253,2025-06,Unknown,Laptop,2,199.7,583 Main Road,Cash,TRK17354,Pending
+ORD2001 -0C79909,2023-08,Unknown,Printer,2,68.81,642 Main Road,Gift Card,TRK86742,Shipped
+ORD2001 -2C73370,2024-04,Unknown,Laptop,1,44.35,595 Main Road,Gift Card,TRK67820,Cancelled
+ORD2001 -2C50682,2024-11,Unknown,Monitor,2,250.98,598 Main Road,Credit CarD,TRK12242,Delivered
+ORD2001 -2C21905,2023-12,Unknown,Tablet,1,298.06,478 Main Road,Debit Card,TRK31863,Pending
+ORD2001 -1C61440,2023-04,Unknown,Phone,1,583.9,714 Main Road,Cash,TRK33114,Returned
+ORD20014-3C33110,2025-05,Unknown,Chair,3,528.14,388 Main Road,Online,TRK38624,Delivered
+ORD20014-1C80004,2023-11,Unknown,Printer,3,684.14,151 Main Road,Cash,TRK66230,Cancelled
+ORD20014-0C86374,2023-09,Unknown,Desk,5,272.77,573 Main Road,Cash,TRK79451,Pending
+ORD20014-1C66521,2024-06,Unknown,Chair,4,400.07,933 Main Road,Online,TRK34654,Shipped
+ORD20014-0C63365,2023-08,Unknown,Desk,5,219.78,895 Main Road,Unknown,TRK80100,Pending
+ORD20014-0C85929,2024-03,Unknown,Printer,3,146.91,798 Main Road,Credit CarD,TRK29318,Delivered
+ORD20014-3C84645,2025-04,Unknown,Tablet,2,411.49,404 Main Road,Unknown,TRK68893,Returned
+ORD20014-0C46316,2025-05,Unknown,Laptop,2,465.18,893 Main Road,Unknown,TRK16196,Cancelled
+ORD20014-1C35100,2024-12,Unknown,Phone,2,319.91,139 Main Road,Unknown,TRK56853,Cancelled
+ORD20014-2C39671,2023-12,Unknown,Laptop,1,217.56,174 Main Road,Debit Card,TRK47153,Delivered
+ORD2001 -1C25503,2023-12,Unknown,Phone,2,105.57,981 Main Road,Debit Card,TRK29878,Returned
+ORD2001 -0C32960,2023-12,Unknown,Printer,5,444.76,947 Main Road,Debit Card,TRK91226,Returned
+ORD2001 -0C77736,2025-01,Unknown,Chair,2,399.04,659 Main Road,Cash,TRK90329,Cancelled
+ORD2001 -1C71570,2024-12,Unknown,Chair,4,534.48,437 Main Road,Online,TRK95992,Returned
+ORD2001 -2C73587,2023-07,Unknown,Phone,4,408.21,727 Main Road,Unknown,TRK13955,Pending
+ORD2001 -2C62740,2023-02,Unknown,Phone,1,424.4,446 Main Road,Online,TRK20706,Shipped
+ORD2001 -0C58808,2024-11,Unknown,Chair,2,269.83,651 Main Road,Online,TRK24451,Delivered
+ORD2001 -2C50422,2025-02,Unknown,Monitor,2,564.58,636 Main Road,Online,TRK71227,Returned
+ORD2001 -1C23334,2024-05,Unknown,Tablet,1,331.06,737 Main Road,Unknown,TRK46335,Pending
+ORD2001 -3C48965,2023-10,Unknown,Printer,1,299.35,819 Main Road,Unknown,TRK50921,Cancelled
+ORD2001 -1C38669,2023-02,Unknown,Monitor,4,101.32,240 Main Road,Cash,TRK81738,Pending
+ORD2001 -2C35091,2024-03,Unknown,Monitor,1,211.14,513 Main Road,Unknown,TRK53784,Cancelled
+ORD2001 -2C82313,2023-07,Unknown,Chair,3,65.86,917 Main Road,Online,TRK79854,Pending
+ORD2001 -2C99589,2025-06,Unknown,Tablet,1,641.39,277 Main Road,Online,TRK16695,Cancelled
+ORD2001 -2C70566,2023-12,Unknown,Desk,5,536.58,667 Main Road,Gift Card,TRK49673,Pending
+ORD2001 -1C60355,2024-09,Unknown,Monitor,2,500.29,226 Main Road,Online,TRK30155,Returned
+ORD2001 -0C28889,2025-03,Unknown,Chair,3,86.29,565 Main Road,Cash,TRK23791,Delivered
+ORD2001 -2C88304,2023-05,Unknown,Chair,2,384.14,219 Main Road,Online,TRK44268,Returned
+ORD2001 -0C49517,2025-01,Unknown,Printer,1,594.96,878 Main Road,Cash,TRK78551,Returned
+ORD2001 -0C35785,2024-04,Unknown,Printer,1,427.82,732 Main Road,Online,TRK78923,Delivered
+ORD2001 -0C80223,2025-04,Unknown,Desk,4,662.94,535 Main Road,Cash,TRK68632,Cancelled
+ORD2001 -1C20448,2023-08,Unknown,Tablet,2,148.22,336 Main Road,Credit CarD,TRK67379,Delivered
+ORD2001 -0C34134,2025-04,Unknown,Printer,1,254.12,365 Main Road,Online,TRK43074,Delivered
+ORD2001 -2C95901,2024-03,Unknown,Phone,3,664.46,806 Main Road,Online,TRK56989,Delivered
+ORD2001 -1C51145,2024-04,Unknown,Printer,4,600.81,790 Main Road,Debit Card,TRK59154,Delivered
+ORD2001 -0C78170,2025-02,Unknown,Chair,5,68.34,332 Main Road,Debit Card,TRK71410,Pending
+ORD2001 -2C80151,2025-06,Unknown,Tablet,4,430.83,553 Main Road,Gift Card,TRK88251,Pending
+ORD2001 -0C55632,2023-08,Unknown,Chair,5,431.69,354 Main Road,Unknown,TRK13003,Pending
+ORD2001 -1C53070,2024-04,Unknown,Chair,4,512.06,283 Main Road,Online,TRK49791,Delivered
+ORD2001 -2C27401,2024-11,Unknown,Laptop,3,539.91,500 Main Road,Credit CarD,TRK14332,Delivered
+ORD20018-1C87216,2023-03,Unknown,Tablet,5,316.07,970 Main Road,Cash,TRK18713,Returned
+ORD20018-3C38966,2024-08,Unknown,Printer,5,404.39,247 Main Road,Online,TRK17205,Shipped
+ORD20018-1C16612,2025-03,Unknown,Desk,1,600.54,596 Main Road,Debit Card,TRK96188,Pending
+ORD20018-1C39246,2024-04,Unknown,Monitor,5,186.28,258 Main Road,Debit Card,TRK16658,Delivered
+ORD20018-0C65180,2024-04,Unknown,Tablet,4,214.54,231 Main Road,Gift Card,TRK39255,Cancelled
+ORD20018-0C46877,2025-02,Unknown,Laptop,1,210.7,572 Main Road,Online,TRK96935,Shipped
+ORD20018-0C30334,2023-12,Unknown,Phone,2,133.55,322 Main Road,Cash,TRK66388,Pending
+ORD20018-0C21227,2023-02,Unknown,Chair,1,590.87,689 Main Road,Gift Card,TRK79129,Returned
+ORD20018-1C97715,2025-03,Unknown,Chair,2,363.91,927 Main Road,Gift Card,TRK19515,Shipped
+ORD20018-0C48939,2023-07,Unknown,Printer,5,429.45,597 Main Road,Gift Card,TRK62786,Cancelled
+ORD20019-3C35483,2024-08,Unknown,Printer,3,223.7,725 Main Road,Cash,TRK79638,Returned
+ORD20019-0C51494,2025-03,Unknown,Laptop,2,488.87,505 Main Road,Online,TRK58520,Cancelled
+ORD20019-1C58410,2023-08,Unknown,Desk,1,645.46,151 Main Road,Gift Card,TRK19749,Cancelled
+ORD20019-2C11644,2023-07,Unknown,Printer,1,46.66,429 Main Road,Cash,TRK81320,Cancelled
+ORD20019-0C53501,2024-06,Unknown,Monitor,1,249.57,899 Main Road,Cash,TRK90144,Shipped
+ORD20019-2C63619,2024-04,Unknown,Chair,3,619.21,801 Main Road,Debit Card,TRK65385,Cancelled
+ORD20019-2C40882,2025-01,Unknown,Desk,4,217.13,719 Main Road,Cash,TRK64165,Delivered
+ORD20019-2C80135,2023-08,Unknown,Laptop,5,221.51,723 Main Road,Cash,TRK95222,Returned
+ORD20019-1C37594,2024-06,Unknown,Laptop,4,340.3,926 Main Road,Cash,TRK94405,Cancelled
+ORD20019-2C87524,2025-01,Unknown,Phone,1,0.0,358 Main Road,Online,TRK21114,Returned
+ORD20020-0C97681,2025-06,Unknown,Tablet,5,433.26,895 Main Road,Credit CarD,TRK37531,Delivered
+ORD20020-1C10126,2023-06,Unknown,Monitor,2,674.9,146 Main Road,Online,TRK75607,Shipped
+ORD20020-0C36938,2025-02,Unknown,Monitor,3,253.98,636 Main Road,Unknown,TRK52522,Cancelled
+ORD20020-2C99173,2025-01,Unknown,Printer,3,356.84,172 Main Road,Online,TRK89849,Shipped
+ORD20020-0C99775,2023-09,Unknown,Laptop,4,413.71,478 Main Road,Gift Card,TRK21638,Cancelled
+ORD20020-0C19266,2023-03,Unknown,Desk,3,147.39,609 Main Road,Debit Card,TRK58357,Returned
+ORD20020-1C31072,2024-04,Unknown,Laptop,4,229.1,729 Main Road,Gift Card,TRK77172,Returned
+ORD20020-1C54595,2025-03,Unknown,Phone,1,121.96,999 Main Road,Debit Card,TRK44416,Delivered
+ORD20020-0C87777,2024-10,Unknown,Desk,2,408.32,597 Main Road,Online,TRK29003,Shipped
+ORD20020-2C35854,2023-08,Unknown,Tablet,5,187.97,706 Main Road,Cash,TRK30615,Returned
+ORD2002 -0C93821,2024-12,Unknown,Chair,3,358.48,513 Main Road,Gift Card,TRK10658,Delivered
+ORD2002 -0C54390,2025-01,Unknown,Printer,3,193.58,185 Main Road,Gift Card,TRK83853,Pending
+ORD2002 -2C53215,2023-06,Unknown,Monitor,1,265.38,367 Main Road,Unknown,TRK34751,Cancelled
+ORD2002 -2C71122,2023-04,Unknown,Laptop,1,634.4,317 Main Road,Cash,TRK54757,Cancelled
+ORD2002 -2C29483,2024-08,Unknown,Desk,4,305.72,673 Main Road,Online,TRK89423,Delivered
+ORD2002 -1C26767,2023-08,Unknown,Printer,1,303.6,432 Main Road,Cash,TRK24585,Shipped
+ORD2002 -1C70492,2025-04,Unknown,Monitor,4,0.0,811 Main Road,Online,TRK84625,Cancelled
+ORD2002 -2C61549,2024-05,Unknown,Desk,4,321.51,908 Main Road,Cash,TRK65596,Returned
+ORD2002 -2C11665,2023-04,Unknown,Tablet,3,112.46,882 Main Road,Gift Card,TRK10993,Shipped
+ORD2002 -0C48946,2025-05,Unknown,Laptop,5,61.97,457 Main Road,Cash,TRK99387,Delivered
+ORD2002 -1C79506,2023-07,Unknown,Laptop,2,373.17,497 Main Road,Unknown,TRK95188,Pending
+ORD2002 -2C93473,2024-02,Unknown,Tablet,5,639.37,552 Main Road,Debit Card,TRK50003,Pending
+ORD2002 -0C43124,2023-05,Unknown,Chair,4,693.36,931 Main Road,Online,TRK17293,Shipped
+ORD2002 -1C22783,2024-09,Unknown,Phone,4,692.91,673 Main Road,Unknown,TRK55009,Pending
+ORD2002 -2C18567,2023-09,Unknown,Printer,4,91.46,507 Main Road,Cash,TRK17554,Cancelled
+ORD2002 -1C99879,2024-03,Unknown,Phone,3,273.96,692 Main Road,Debit Card,TRK50246,Returned
+ORD2002 -2C31501,2025-06,Unknown,Desk,3,588.05,242 Main Road,Gift Card,TRK93063,Delivered
+ORD2002 -0C93220,2023-11,Unknown,Monitor,2,365.17,353 Main Road,Online,TRK89023,Cancelled
+ORD2002 -1C57867,2023-05,Unknown,Chair,4,385.92,579 Main Road,Unknown,TRK92055,Cancelled
+ORD2002 -2C62622,2025-03,Unknown,Tablet,1,562.61,762 Main Road,Credit CarD,TRK70997,Delivered
+ORD2002 -1C94595,2023-12,Unknown,Desk,4,61.91,948 Main Road,Gift Card,TRK24497,Delivered
+ORD2002 -0C30955,2023-11,Unknown,Phone,4,41.9,327 Main Road,Gift Card,TRK46898,Pending
+ORD2002 -1C20731,2023-05,Unknown,Printer,4,444.44,610 Main Road,Debit Card,TRK75568,Cancelled
+ORD2002 -2C30168,2024-08,Unknown,Phone,3,311.33,146 Main Road,Cash,TRK73699,Cancelled
+ORD2002 -2C79842,2024-11,Unknown,Printer,4,236.41,337 Main Road,Debit Card,TRK26957,Pending
+ORD2002 -2C32854,2023-02,Unknown,Desk,1,65.45,815 Main Road,Cash,TRK30009,Pending
+ORD2002 -0C14847,2023-01,Unknown,Monitor,1,318.81,562 Main Road,Debit Card,TRK39663,Pending
+ORD2002 -1C88645,2024-03,Unknown,Monitor,3,583.72,783 Main Road,Unknown,TRK74097,Shipped
+ORD2002 -1C66149,2024-12,Unknown,Desk,4,384.32,770 Main Road,Unknown,TRK76307,Pending
+ORD2002 -1C20256,2024-12,Unknown,Tablet,3,538.74,456 Main Road,Online,TRK71127,Shipped
+ORD20024-1C14983,2023-07,Unknown,Tablet,1,17.24,255 Main Road,Online,TRK93444,Pending
+ORD20024-1C20817,2023-05,Unknown,Chair,5,615.67,407 Main Road,Online,TRK44164,Pending
+ORD20024-0C94921,2023-05,Unknown,Printer,2,219.1,134 Main Road,Online,TRK97794,Pending
+ORD20024-0C54725,2025-05,Unknown,Chair,2,144.66,506 Main Road,Online,TRK30601,Cancelled
+ORD20024-1C98096,2023-02,Unknown,Desk,2,317.77,838 Main Road,Debit Card,TRK51518,Cancelled
+ORD20024-2C12667,2025-04,Unknown,Laptop,1,223.3,306 Main Road,Online,TRK25390,Returned
+ORD20024-3C55354,2024-08,Unknown,Desk,2,342.11,164 Main Road,Gift Card,TRK15439,Shipped
+ORD20024-2C14600,2023-07,Unknown,Printer,2,220.9,785 Main Road,Gift Card,TRK84984,Shipped
+ORD20024-0C97187,2023-07,Unknown,Laptop,1,670.54,471 Main Road,Cash,TRK62283,Shipped
+ORD20024-0C39106,2024-02,Unknown,Printer,1,546.19,245 Main Road,Cash,TRK35464,Pending
+ORD2002 -0C93379,2023-04,Unknown,Desk,3,42.95,318 Main Road,Gift Card,TRK67954,Returned
+ORD2002 -1C93175,2025-05,Unknown,Monitor,4,14.69,814 Main Road,Cash,TRK32995,Cancelled
+ORD2002 -2C19648,2024-09,Unknown,Phone,4,668.36,821 Main Road,Gift Card,TRK51297,Cancelled
+ORD2002 -2C14891,2024-03,Unknown,Chair,4,413.74,743 Main Road,Gift Card,TRK79471,Returned
+ORD2002 -2C10866,2023-12,Unknown,Monitor,3,263.19,770 Main Road,Online,TRK34809,Delivered
+ORD2002 -1C47283,2024-05,Unknown,Monitor,1,263.96,806 Main Road,Gift Card,TRK56235,Returned
+ORD2002 -3C94323,2025-06,Unknown,Chair,5,75.81,463 Main Road,Gift Card,TRK22663,Returned
+ORD2002 -2C89732,2024-04,Unknown,Phone,1,406.22,712 Main Road,Unknown,TRK41059,Cancelled
+ORD2002 -2C87764,2024-02,Unknown,Tablet,2,103.41,294 Main Road,Online,TRK94082,Shipped
+ORD2002 -1C20977,2023-06,Unknown,Chair,4,435.12,636 Main Road,Credit CarD,TRK54991,Delivered
+ORD2002 -1C12245,2023-05,Unknown,Monitor,2,407.79,153 Main Road,Debit Card,TRK22000,Shipped
+ORD2002 -2C68976,2025-05,Unknown,Phone,5,173.65,460 Main Road,Gift Card,TRK25491,Delivered
+ORD2002 -1C69476,2023-01,Unknown,Phone,4,249.07,642 Main Road,Unknown,TRK65869,Returned
+ORD2002 -2C71040,2023-03,Unknown,Phone,4,434.85,250 Main Road,Unknown,TRK41397,Pending
+ORD2002 -0C71035,2024-08,Unknown,Tablet,1,436.77,977 Main Road,Cash,TRK19599,Returned
+ORD2002 -2C20752,2023-12,Unknown,Printer,1,572.13,150 Main Road,Debit Card,TRK22298,Cancelled
+ORD2002 -0C38840,2024-06,Unknown,Chair,4,583.07,589 Main Road,Unknown,TRK48484,Cancelled
+ORD2002 -1C84480,2025-04,Unknown,Chair,5,468.51,803 Main Road,Debit Card,TRK62361,Delivered
+ORD2002 -1C37032,2023-08,Unknown,Phone,2,423.88,655 Main Road,Debit Card,TRK48639,Delivered
+ORD2002 -2C48942,2023-11,Unknown,Tablet,4,663.67,129 Main Road,Unknown,TRK29355,Pending
+ORD2002 -0C13540,2023-06,Unknown,Printer,4,309.91,127 Main Road,Debit Card,TRK81087,Shipped
+ORD2002 -2C59572,2023-03,Unknown,Monitor,1,542.07,791 Main Road,Cash,TRK16792,Shipped
+ORD2002 -1C29758,2023-09,Unknown,Chair,2,399.32,119 Main Road,Online,TRK12990,Pending
+ORD2002 -2C11849,2024-10,Unknown,Tablet,2,238.25,974 Main Road,Online,TRK91195,Cancelled
+ORD2002 -0C50967,2023-02,Unknown,Phone,2,182.4,884 Main Road,Gift Card,TRK65300,Cancelled
+ORD2002 -0C80735,2023-11,Unknown,Chair,2,65.07,360 Main Road,Unknown,TRK99880,Cancelled
+ORD2002 -2C99050,2025-03,Unknown,Printer,2,600.57,654 Main Road,Debit Card,TRK56927,Returned
+ORD2002 -0C11210,2024-09,Unknown,Chair,5,90.92,910 Main Road,Credit CarD,TRK44929,Delivered
+ORD2002 -1C46015,2024-11,Unknown,Laptop,5,362.46,299 Main Road,Cash,TRK46598,Delivered
+ORD2002 -2C69167,2023-10,Unknown,Chair,3,55.01,263 Main Road,Online,TRK12425,Pending
+ORD20028-2C55388,2023-03,Unknown,Tablet,3,404.62,740 Main Road,Gift Card,TRK75741,Delivered
+ORD20028-2C87181,2023-07,Unknown,Desk,4,654.79,195 Main Road,Cash,TRK60093,Pending
+ORD20028-2C30411,2025-04,Unknown,Printer,4,637.79,375 Main Road,Gift Card,TRK71810,Cancelled
+ORD20028-2C39638,2025-02,Unknown,Laptop,4,540.33,990 Main Road,Cash,TRK69745,Shipped
+ORD20028-1C27203,2023-02,Unknown,Laptop,5,208.17,516 Main Road,Unknown,TRK22023,Returned
+ORD20028-1C67583,2025-06,Unknown,Phone,1,338.31,974 Main Road,Online,TRK93281,Delivered
+ORD20028-0C70554,2025-04,Unknown,Monitor,3,139.45,187 Main Road,Gift Card,TRK61086,Returned
+ORD20028-2C70437,2023-11,Unknown,Chair,4,655.18,630 Main Road,Online,TRK26628,Shipped
+ORD20028-1C97643,2023-03,Unknown,Laptop,4,512.75,537 Main Road,Debit Card,TRK60831,Returned
+ORD20028-2C17136,2023-07,Unknown,Chair,4,160.49,333 Main Road,Unknown,TRK55362,Shipped
+ORD20029-0C24901,2023-05,Unknown,Chair,3,99.9,258 Main Road,Cash,TRK14029,Delivered
+ORD20029-1C61521,2024-05,Unknown,Phone,2,345.01,670 Main Road,Credit CarD,TRK93676,Delivered
+ORD20029-1C39639,2025-01,Unknown,Monitor,1,65.95,185 Main Road,Credit CarD,TRK31042,Delivered
+ORD20029-1C33220,2023-02,Unknown,Tablet,4,463.04,564 Main Road,Gift Card,TRK40450,Returned
+ORD20029-0C65414,2025-04,Unknown,Phone,2,297.71,208 Main Road,Online,TRK67562,Shipped
+ORD20029-2C49009,2023-01,Unknown,Printer,5,107.48,278 Main Road,Debit Card,TRK46285,Cancelled
+ORD20029-1C48453,2024-06,Unknown,Desk,5,638.8,434 Main Road,Debit Card,TRK52110,Cancelled
+ORD20029-2C68078,2023-02,Unknown,Desk,2,493.88,252 Main Road,Unknown,TRK64862,Returned
+ORD20029-1C19402,2023-12,Unknown,Printer,4,301.17,267 Main Road,Online,TRK97825,Cancelled
+ORD20029-2C30711,2024-01,Unknown,Monitor,1,278.66,856 Main Road,Gift Card,TRK42696,Cancelled
+ORD20030-0C39000,2024-09,Unknown,Phone,1,287.46,894 Main Road,Debit Card,TRK33753,Returned
+ORD20030-1C31105,2023-05,Unknown,Chair,1,583.99,726 Main Road,Cash,TRK40149,Cancelled
+ORD20030-1C29432,2023-05,Unknown,Chair,3,468.74,121 Main Road,Cash,TRK44142,Pending
+ORD20030-0C48531,2024-12,Unknown,Tablet,1,30.54,368 Main Road,Debit Card,TRK95462,Returned
+ORD20030-1C86762,2024-10,Unknown,Monitor,5,408.73,326 Main Road,Gift Card,TRK75686,Delivered
+ORD20030-2C63822,2023-11,Unknown,Laptop,4,126.89,235 Main Road,Cash,TRK59353,Pending
+ORD20030-0C70495,2024-06,Unknown,Printer,2,57.07,238 Main Road,Debit Card,TRK65511,Returned
+ORD20030-0C92407,2023-07,Unknown,Laptop,3,557.41,135 Main Road,Online,TRK11755,Delivered
+ORD20030-1C75888,2023-12,Unknown,Printer,3,448.9,790 Main Road,Debit Card,TRK98467,Returned
+ORD20030-0C63153,2023-10,Unknown,Chair,4,549.76,625 Main Road,Debit Card,TRK38033,Delivered
+ORD2003 -2C85863,2024-02,Unknown,Printer,3,132.48,968 Main Road,Online,TRK16094,Shipped
+ORD2003 -1C71698,2025-05,Unknown,Desk,5,489.37,274 Main Road,Online,TRK34786,Returned
+ORD2003 -2C35397,2025-05,Unknown,Printer,5,66.31,579 Main Road,Gift Card,TRK64742,Pending
+ORD2003 -0C67687,2023-07,Unknown,Chair,2,434.3,978 Main Road,Cash,TRK22838,Delivered
+ORD2003 -0C29931,2023-10,Unknown,Desk,4,153.09,540 Main Road,Online,TRK48712,Delivered
+ORD2003 -1C59139,2025-05,Unknown,Tablet,5,91.67,301 Main Road,Online,TRK45507,Cancelled
+ORD2003 -0C66078,2023-10,Unknown,Desk,4,275.28,101 Main Road,Gift Card,TRK86474,Shipped
+ORD2003 -1C88370,2023-04,Unknown,Monitor,2,139.95,339 Main Road,Online,TRK22575,Returned
+ORD2003 -2C93375,2024-07,Unknown,Chair,3,148.72,317 Main Road,Debit Card,TRK95706,Cancelled
+ORD2003 -0C53049,2023-12,Unknown,Laptop,2,563.06,413 Main Road,Cash,TRK48974,Returned
+ORD2003 -1C55590,2024-12,Unknown,Printer,1,625.51,772 Main Road,Unknown,TRK48792,Shipped
+ORD2003 -0C47086,2023-08,Unknown,Phone,4,152.29,135 Main Road,Debit Card,TRK44194,Cancelled
+ORD2003 -1C48646,2024-06,Unknown,Phone,5,231.82,339 Main Road,Debit Card,TRK18233,Delivered
+ORD2003 -2C29416,2025-01,Unknown,Laptop,1,150.17,414 Main Road,Debit Card,TRK63820,Returned
+ORD2003 -1C13525,2024-06,Unknown,Tablet,3,70.93,847 Main Road,Debit Card,TRK70193,Returned
+ORD2003 -2C53545,2023-06,Unknown,Desk,3,361.39,665 Main Road,Unknown,TRK61123,Shipped
+ORD2003 -0C65986,2024-07,Unknown,Laptop,5,670.48,273 Main Road,Gift Card,TRK98353,Returned
+ORD2003 -2C17302,2023-07,Unknown,Phone,1,359.99,385 Main Road,Gift Card,TRK43940,Cancelled
+ORD2003 -2C18404,2023-02,Unknown,Tablet,5,674.04,546 Main Road,Online,TRK89401,Cancelled
+ORD2003 -2C88371,2024-12,Unknown,Chair,4,283.16,306 Main Road,Unknown,TRK63224,Shipped
+ORD2003 -0C38068,2024-06,Unknown,Desk,5,260.53,532 Main Road,Gift Card,TRK54059,Pending
+ORD2003 -1C78724,2023-04,Unknown,Printer,3,422.13,187 Main Road,Online,TRK25703,Delivered
+ORD2003 -0C26163,2024-07,Unknown,Desk,5,125.02,607 Main Road,Debit Card,TRK67499,Pending
+ORD2003 -1C87124,2024-04,Unknown,Phone,1,198.51,818 Main Road,Unknown,TRK52086,Returned
+ORD2003 -2C90348,2024-03,Unknown,Chair,4,224.75,728 Main Road,Online,TRK20635,Delivered
+ORD2003 -0C58721,2025-03,Unknown,Tablet,3,205.86,978 Main Road,Gift Card,TRK34801,Shipped
+ORD2003 -2C88174,2023-12,Unknown,Laptop,1,18.2,441 Main Road,Debit Card,TRK10143,Pending
+ORD2003 -2C77763,2023-05,Unknown,Tablet,3,502.77,599 Main Road,Debit Card,TRK66980,Returned
+ORD2003 -0C53627,2023-11,Unknown,Phone,5,305.49,704 Main Road,Debit Card,TRK64112,Shipped
+ORD2003 -1C84563,2024-04,Unknown,Printer,2,236.33,398 Main Road,Online,TRK62422,Pending
+ORD20034-2C76207,2023-04,Unknown,Laptop,5,521.25,826 Main Road,Cash,TRK25569,Cancelled
+ORD20034-2C94671,2024-09,Unknown,Tablet,1,167.15,293 Main Road,Gift Card,TRK61357,Shipped
+ORD20034-2C69994,2025-06,Unknown,Monitor,5,466.42,619 Main Road,Gift Card,TRK95935,Returned
+ORD20034-2C64638,2023-02,Unknown,Printer,1,527.57,919 Main Road,Debit Card,TRK64087,Pending
+ORD20034-0C95623,2025-03,Unknown,Tablet,3,623.34,248 Main Road,Online,TRK67558,Cancelled
+ORD20034-0C24751,2023-12,Unknown,Tablet,5,501.26,259 Main Road,Gift Card,TRK37285,Shipped
+ORD20034-0C31764,2024-12,Unknown,Tablet,1,655.09,876 Main Road,Cash,TRK44680,Pending
+ORD20034-0C83556,2024-02,Unknown,Printer,4,264.79,380 Main Road,Unknown,TRK21109,Pending
+ORD20034-1C24369,2024-03,Unknown,Laptop,3,359.73,885 Main Road,Debit Card,TRK72633,Returned
+ORD20034-3C39648,2023-11,Unknown,Chair,1,465.33,824 Main Road,Gift Card,TRK56016,Delivered
+ORD2003 -0C13296,2023-06,Unknown,Chair,2,54.41,495 Main Road,Online,TRK60127,Shipped
+ORD2003 -1C94248,2025-02,Unknown,Laptop,1,64.66,494 Main Road,Debit Card,TRK89406,Delivered
+ORD2003 -3C26637,2023-08,Unknown,Chair,5,173.96,995 Main Road,Debit Card,TRK59546,Pending
+ORD2003 -2C16012,2025-03,Unknown,Tablet,1,630.82,171 Main Road,Online,TRK15195,Delivered
+ORD2003 -1C31772,2023-07,Unknown,Phone,1,693.41,992 Main Road,Debit Card,TRK11970,Shipped
+ORD2003 -0C18353,2025-06,Unknown,Tablet,3,433.33,677 Main Road,Unknown,TRK78766,Cancelled
+ORD2003 -0C26966,2023-05,Unknown,Printer,5,374.58,907 Main Road,Gift Card,TRK83889,Cancelled
+ORD2003 -0C74982,2023-07,Unknown,Laptop,5,408.56,398 Main Road,Debit Card,TRK98700,Delivered
+ORD2003 -0C70633,2024-04,Unknown,Tablet,2,183.67,747 Main Road,Online,TRK82540,Cancelled
+ORD2003 -0C95643,2023-06,Unknown,Desk,4,606.57,303 Main Road,Debit Card,TRK23286,Delivered
+ORD2003 -0C53810,2024-06,Unknown,Phone,4,589.57,779 Main Road,Cash,TRK34630,Pending
+ORD2003 -2C53464,2024-06,Unknown,Printer,5,659.85,197 Main Road,Credit CarD,TRK32743,Delivered
+ORD2003 -2C53697,2023-06,Unknown,Monitor,4,206.84,312 Main Road,Cash,TRK60476,Cancelled
+ORD2003 -2C31668,2024-05,Unknown,Laptop,5,113.87,871 Main Road,Unknown,TRK42584,Pending
+ORD2003 -2C85282,2023-11,Unknown,Phone,5,628.74,740 Main Road,Cash,TRK86767,Cancelled
+ORD2003 -1C56796,2025-02,Unknown,Phone,1,678.38,607 Main Road,Unknown,TRK74263,Cancelled
+ORD2003 -1C95213,2023-02,Unknown,Printer,3,602.24,603 Main Road,Debit Card,TRK40630,Pending
+ORD2003 -2C13108,2024-04,Unknown,Laptop,5,658.77,712 Main Road,Gift Card,TRK82284,Pending
+ORD2003 -0C85322,2023-05,Unknown,Monitor,3,271.02,403 Main Road,Unknown,TRK89728,Cancelled
+ORD2003 -2C43545,2024-12,Unknown,Monitor,5,375.25,216 Main Road,Gift Card,TRK73937,Pending
+ORD2003 -0C80649,2025-05,Unknown,Phone,1,312.11,870 Main Road,Online,TRK41143,Cancelled
+ORD2003 -0C59752,2023-01,Unknown,Phone,5,307.76,179 Main Road,Gift Card,TRK82229,Pending
+ORD2003 -1C53645,2025-02,Unknown,Chair,3,483.53,166 Main Road,Cash,TRK12123,Returned
+ORD2003 -0C60178,2023-01,Unknown,Laptop,3,341.15,969 Main Road,Cash,TRK84505,Pending
+ORD2003 -1C20286,2024-09,Unknown,Monitor,1,571.9,129 Main Road,Gift Card,TRK67648,Pending
+ORD2003 -1C87547,2025-01,Unknown,Monitor,4,95.03,400 Main Road,Online,TRK71027,Shipped
+ORD2003 -2C64549,2023-08,Unknown,Monitor,5,201.22,341 Main Road,Debit Card,TRK20788,Pending
+ORD2003 -2C24884,2024-07,Unknown,Monitor,1,260.26,625 Main Road,Online,TRK44538,Pending
+ORD2003 -0C62666,2024-02,Unknown,Chair,5,64.5,148 Main Road,Unknown,TRK91029,Pending
+ORD2003 -2C47284,2024-09,Unknown,Phone,3,297.67,500 Main Road,Online,TRK85756,Shipped
+ORD20038-2C35355,2024-04,Unknown,Printer,4,331.9,127 Main Road,Cash,TRK52935,Pending
+ORD20038-0C29467,2023-06,Unknown,Chair,1,191.76,223 Main Road,Unknown,TRK98103,Returned
+ORD20038-3C26718,2025-01,Unknown,Printer,4,263.09,272 Main Road,Debit Card,TRK91702,Shipped
+ORD20038-2C18944,2023-01,Unknown,Chair,4,393.8,837 Main Road,Unknown,TRK45275,Pending
+ORD20038-2C35628,2024-11,Unknown,Chair,3,553.57,147 Main Road,Unknown,TRK45688,Returned
+ORD20038-3C56851,2023-10,Unknown,Chair,5,191.63,752 Main Road,Gift Card,TRK65290,Delivered
+ORD20038-2C12421,2023-04,Unknown,Tablet,1,93.02,373 Main Road,Online,TRK32588,Returned
+ORD20038-2C25316,2024-06,Unknown,Printer,2,39.53,904 Main Road,Unknown,TRK55423,Shipped
+ORD20038-2C22657,2023-12,Unknown,Printer,3,633.97,152 Main Road,Cash,TRK49157,Pending
+ORD20038-1C29703,2023-12,Unknown,Desk,4,697.5,558 Main Road,Cash,TRK40543,Shipped
+ORD20039-1C55996,2023-07,Unknown,Printer,5,508.69,885 Main Road,Cash,TRK30547,Delivered
+ORD20039-1C60037,2025-01,Unknown,Laptop,2,527.46,516 Main Road,Debit Card,TRK82009,Cancelled
+ORD20039-2C95100,2024-02,Unknown,Phone,1,627.2,197 Main Road,Online,TRK47366,Delivered
+ORD20039-1C39906,2024-07,Unknown,Printer,1,75.01,921 Main Road,Unknown,TRK24632,Returned
+ORD20039-0C70148,2023-07,Unknown,Desk,5,529.55,359 Main Road,Gift Card,TRK34848,Shipped
+ORD20039-2C30010,2025-04,Unknown,Phone,3,127.41,830 Main Road,Gift Card,TRK35386,Delivered
+ORD20039-0C99217,2023-12,Unknown,Tablet,5,287.13,778 Main Road,Online,TRK82004,Shipped
+ORD20039-2C30184,2023-09,Unknown,Monitor,1,427.06,987 Main Road,Online,TRK86674,Cancelled
+ORD20039-0C50275,2024-09,Unknown,Phone,5,53.93,729 Main Road,Gift Card,TRK98925,Shipped
+ORD20039-0C64641,2024-01,Unknown,Tablet,5,423.93,319 Main Road,Debit Card,TRK32012,Returned
+ORD20040-2C56266,2024-09,Unknown,Desk,4,160.22,304 Main Road,Debit Card,TRK60088,Returned
+ORD20040-0C98635,2025-04,Unknown,Printer,1,538.68,197 Main Road,Debit Card,TRK14225,Returned
+ORD20040-0C83026,2023-04,Unknown,Printer,5,337.38,858 Main Road,Gift Card,TRK79746,Shipped
+ORD20040-1C28893,2024-11,Unknown,Tablet,1,620.21,740 Main Road,Online,TRK98333,Returned
+ORD20040-0C45482,2023-03,Unknown,Monitor,2,99.1,440 Main Road,Cash,TRK54571,Delivered
+ORD20040-2C97774,2025-01,Unknown,Monitor,4,451.97,603 Main Road,Online,TRK64664,Cancelled
+ORD20040-1C11657,2023-12,Unknown,Tablet,4,66.1,572 Main Road,Cash,TRK50284,Returned
+ORD20040-1C85993,2023-08,Unknown,Tablet,4,547.32,250 Main Road,Cash,TRK72547,Returned
+ORD20040-0C11906,2025-01,Unknown,Printer,3,412.53,536 Main Road,Online,TRK31140,Pending
+ORD20040-2C45187,2023-06,Unknown,Desk,5,84.13,767 Main Road,Online,TRK12320,Delivered
+ORD2004 -1C37375,2024-01,Unknown,Tablet,2,518.23,184 Main Road,Debit Card,TRK52470,Shipped
+ORD2004 -1C66567,2024-06,Unknown,Desk,2,39.51,981 Main Road,Online,TRK21174,Shipped
+ORD2004 -1C42451,2025-04,Unknown,Tablet,5,133.01,246 Main Road,Unknown,TRK31313,Returned
+ORD2004 -0C13923,2023-10,Unknown,Tablet,1,118.8,123 Main Road,Online,TRK87598,Delivered
+ORD2004 -0C11829,2025-05,Unknown,Desk,2,139.57,797 Main Road,Cash,TRK84229,Delivered
+ORD2004 -0C62169,2025-04,Unknown,Chair,1,184.15,655 Main Road,Gift Card,TRK64558,Shipped
+ORD2004 -1C20881,2023-07,Unknown,Laptop,2,644.05,652 Main Road,Gift Card,TRK26263,Cancelled
+ORD2004 -2C44492,2023-10,Unknown,Laptop,5,55.41,954 Main Road,Online,TRK51429,Cancelled
+ORD2004 -1C74169,2023-01,Unknown,Printer,1,310.93,862 Main Road,Online,TRK66144,Cancelled
+ORD2004 -1C70999,2024-04,Unknown,Tablet,2,216.66,885 Main Road,Debit Card,TRK75644,Pending
+ORD2004 -2C11921,2024-11,Unknown,Phone,1,452.7,439 Main Road,Debit Card,TRK91362,Shipped
+ORD2004 -1C50683,2023-10,Unknown,Chair,2,288.21,769 Main Road,Debit Card,TRK53032,Cancelled
+ORD2004 -0C76140,2023-06,Unknown,Phone,4,206.6,914 Main Road,Gift Card,TRK25861,Returned
+ORD2004 -2C94311,2024-07,Unknown,Printer,4,685.2,195 Main Road,Gift Card,TRK97308,Cancelled
+ORD2004 -1C49491,2023-04,Unknown,Chair,5,22.94,339 Main Road,Cash,TRK64012,Pending
+ORD2004 -0C40648,2023-03,Unknown,Laptop,2,301.88,488 Main Road,Gift Card,TRK25325,Returned
+ORD2004 -1C40967,2025-03,Unknown,Monitor,5,57.45,315 Main Road,Cash,TRK24839,Cancelled
+ORD2004 -1C25406,2024-12,Unknown,Desk,1,161.24,379 Main Road,Unknown,TRK70952,Pending
+ORD2004 -2C77085,2024-11,Unknown,Chair,4,262.58,895 Main Road,Online,TRK57227,Cancelled
+ORD2004 -1C38126,2024-12,Unknown,Printer,4,515.19,522 Main Road,Unknown,TRK90838,Pending
+ORD2004 -0C87448,2023-06,Unknown,Phone,1,450.07,433 Main Road,Gift Card,TRK44134,Shipped
+ORD2004 -0C62312,2024-10,Unknown,Printer,1,52.54,651 Main Road,Debit Card,TRK59623,Cancelled
+ORD2004 -0C58443,2023-09,Unknown,Tablet,2,424.32,662 Main Road,Unknown,TRK77163,Returned
+ORD2004 -2C36613,2023-08,Unknown,Monitor,3,631.64,785 Main Road,Unknown,TRK13282,Returned
+ORD2004 -2C73893,2023-10,Unknown,Printer,5,327.68,384 Main Road,Unknown,TRK85939,Returned
+ORD2004 -2C48601,2023-05,Unknown,Printer,1,414.47,101 Main Road,Debit Card,TRK97868,Returned
+ORD2004 -1C14568,2023-02,Unknown,Laptop,4,221.33,651 Main Road,Online,TRK73545,Pending
+ORD2004 -1C63378,2024-04,Unknown,Phone,1,512.39,955 Main Road,Online,TRK20863,Delivered
+ORD2004 -0C77800,2025-01,Unknown,Tablet,3,459.34,436 Main Road,Gift Card,TRK27439,Pending
+ORD2004 -0C91155,2024-09,Unknown,Tablet,1,146.32,321 Main Road,Online,TRK36260,Shipped
+ORD20044-0C60215,2024-11,Unknown,Desk,4,83.6,978 Main Road,Debit Card,TRK31727,Pending
+ORD20044-1C52915,2023-12,Unknown,Printer,2,328.54,475 Main Road,Gift Card,TRK79466,Returned
+ORD20044-0C72588,2024-05,Unknown,Chair,5,314.94,661 Main Road,Cash,TRK43410,Pending
+ORD20044-1C61668,2024-05,Unknown,Chair,2,69.64,813 Main Road,Cash,TRK58970,Returned
+ORD20044-0C79508,2024-06,Unknown,Printer,1,135.17,585 Main Road,Online,TRK61882,Shipped
+ORD20044-2C94569,2024-03,Unknown,Phone,1,487.21,227 Main Road,Cash,TRK31351,Delivered
+ORD20044-1C89592,2023-10,Unknown,Laptop,5,509.58,262 Main Road,Online,TRK49442,Delivered
+ORD20044-0C48207,2024-04,Unknown,Printer,2,416.81,356 Main Road,Cash,TRK45355,Returned
+ORD20044-0C16776,2023-09,Unknown,Laptop,2,0.0,854 Main Road,Cash,TRK12860,Pending
+ORD20044-2C91518,2024-08,Unknown,Tablet,3,253.05,286 Main Road,Online,TRK48688,Pending
+ORD2004 -1C36408,2024-01,Unknown,Monitor,5,615.1,160 Main Road,Gift Card,TRK94023,Returned
+ORD2004 -0C14837,2023-04,Unknown,Monitor,1,183.18,647 Main Road,Debit Card,TRK17501,Cancelled
+ORD2004 -2C36467,2023-07,Unknown,Printer,1,75.78,581 Main Road,Cash,TRK20863,Pending
+ORD2004 -0C15017,2025-05,Unknown,Tablet,1,675.57,492 Main Road,Cash,TRK51241,Shipped
+ORD2004 -2C54759,2024-11,Unknown,Laptop,1,109.29,686 Main Road,Debit Card,TRK75583,Cancelled
+ORD2004 -2C58341,2024-03,Unknown,Phone,1,639.83,874 Main Road,Debit Card,TRK32856,Pending
+ORD2004 -2C94479,2023-06,Unknown,Desk,5,62.81,259 Main Road,Unknown,TRK69089,Shipped
+ORD2004 -2C50236,2025-05,Unknown,Desk,4,615.83,545 Main Road,Online,TRK67692,Returned
+ORD2004 -0C31412,2024-07,Unknown,Monitor,4,510.58,196 Main Road,Unknown,TRK61946,Returned
+ORD2004 -2C90142,2024-07,Unknown,Desk,1,334.39,433 Main Road,Unknown,TRK39717,Returned
+ORD2004 -0C83548,2024-10,Unknown,Laptop,1,144.25,474 Main Road,Cash,TRK93822,Returned
+ORD2004 -0C29697,2024-06,Unknown,Tablet,1,401.82,407 Main Road,Unknown,TRK47776,Shipped
+ORD2004 -3C22991,2025-03,Unknown,Phone,1,252.68,731 Main Road,Online,TRK32796,Cancelled
+ORD2004 -2C25276,2023-05,Unknown,Laptop,5,662.78,214 Main Road,Debit Card,TRK14011,Shipped
+ORD2004 -1C39176,2023-03,Unknown,Tablet,4,434.42,739 Main Road,Online,TRK71418,Cancelled
+ORD2004 -2C58773,2024-02,Unknown,Printer,5,513.49,391 Main Road,Gift Card,TRK65438,Cancelled
+ORD2004 -1C37412,2023-07,Unknown,Phone,1,432.47,895 Main Road,Cash,TRK97829,Delivered
+ORD2004 -3C36492,2024-08,Unknown,Desk,1,45.94,572 Main Road,Cash,TRK44350,Cancelled
+ORD2004 -2C90110,2025-06,Unknown,Phone,1,418.36,998 Main Road,Credit CarD,TRK60203,Delivered
+ORD2004 -2C13877,2023-11,Unknown,Chair,5,676.98,893 Main Road,Cash,TRK17254,Cancelled
+ORD2004 -2C25149,2023-09,Unknown,Tablet,4,263.62,672 Main Road,Cash,TRK33538,Shipped
+ORD2004 -1C52717,2025-04,Unknown,Desk,5,551.27,395 Main Road,Online,TRK27625,Cancelled
+ORD2004 -0C60029,2023-01,Unknown,Chair,3,508.12,796 Main Road,Unknown,TRK86461,Cancelled
+ORD2004 -2C28552,2025-02,Unknown,Chair,2,14.93,449 Main Road,Online,TRK71597,Shipped
+ORD2004 -1C72293,2023-11,Unknown,Printer,3,229.34,398 Main Road,Unknown,TRK84378,Shipped
+ORD2004 -1C29844,2025-04,Unknown,Tablet,2,438.62,363 Main Road,Cash,TRK91642,Cancelled
+ORD2004 -1C77872,2024-01,Unknown,Phone,2,513.59,867 Main Road,Online,TRK19292,Returned
+ORD2004 -0C56564,2025-03,Unknown,Phone,2,253.74,481 Main Road,Online,TRK13166,Shipped
+ORD2004 -0C16758,2024-11,Unknown,Tablet,3,62.77,914 Main Road,Gift Card,TRK88544,Shipped
+ORD2004 -1C87011,2023-02,Unknown,Monitor,4,25.29,943 Main Road,Unknown,TRK21429,Pending
+ORD20048-1C21147,2023-06,Unknown,Chair,1,335.1,126 Main Road,Debit Card,TRK93171,Pending
+ORD20048-2C94568,2023-04,Unknown,Laptop,4,484.85,317 Main Road,Debit Card,TRK58653,Delivered
+ORD20048-0C35852,2025-03,Unknown,Monitor,3,381.41,989 Main Road,Online,TRK22302,Pending
+ORD20048-1C66462,2023-01,Unknown,Phone,5,347.92,982 Main Road,Cash,TRK52743,Pending
+ORD20048-2C29092,2024-05,Unknown,Chair,4,15.01,767 Main Road,Cash,TRK90455,Cancelled
+ORD20048-0C46651,2023-08,Unknown,Chair,3,404.79,764 Main Road,Cash,TRK67679,Shipped
+ORD20048-0C88981,2023-02,Unknown,Printer,4,611.26,558 Main Road,Cash,TRK75267,Shipped
+ORD20048-0C40136,2023-03,Unknown,Printer,3,346.52,211 Main Road,Unknown,TRK92924,Pending
+ORD20048-0C81573,2024-12,Unknown,Chair,1,36.65,556 Main Road,Online,TRK96522,Cancelled
+ORD20048-0C11940,2023-09,Unknown,Tablet,3,149.34,589 Main Road,Gift Card,TRK85466,Cancelled
+ORD20049-2C50097,2024-07,Unknown,Chair,5,467.81,539 Main Road,Online,TRK62785,Cancelled
+ORD20049-0C98168,2023-01,Unknown,Phone,5,420.7,481 Main Road,Cash,TRK56423,Pending
+ORD20049-2C39074,2023-10,Unknown,Laptop,5,606.52,103 Main Road,Debit Card,TRK13027,Shipped
+ORD20049-2C84908,2025-01,Unknown,Phone,1,420.26,372 Main Road,Unknown,TRK64135,Pending
+ORD20049-1C64516,2023-07,Unknown,Laptop,3,505.79,459 Main Road,Debit Card,TRK63920,Pending
+ORD20049-0C63827,2025-06,Unknown,Phone,4,493.73,947 Main Road,Debit Card,TRK35730,Pending
+ORD20049-1C93618,2025-03,Unknown,Printer,3,201.21,249 Main Road,Online,TRK66129,Cancelled
+ORD20049-2C93948,2024-10,Unknown,Printer,3,112.29,454 Main Road,Gift Card,TRK77358,Shipped
+ORD20049-1C73961,2023-07,Unknown,Tablet,4,132.56,306 Main Road,Cash,TRK32607,Returned
+ORD20049-0C18138,2023-04,Unknown,Printer,3,539.46,520 Main Road,Unknown,TRK20289,Shipped
+ORD20050-0C79475,2024-04,Unknown,Laptop,5,508.59,169 Main Road,Cash,TRK42168,Returned
+ORD20050-0C88546,2024-02,Unknown,Desk,4,203.46,226 Main Road,Unknown,TRK19867,Pending
+ORD20050-2C69332,2023-05,Unknown,Monitor,3,565.25,745 Main Road,Debit Card,TRK65718,Returned
+ORD20050-3C64554,2023-08,Unknown,Tablet,3,136.84,498 Main Road,Online,TRK95384,Pending
+ORD20050-1C11676,2025-06,Unknown,Monitor,2,464.5,805 Main Road,Online,TRK35726,Cancelled
+ORD20050-1C36014,2023-06,Unknown,Printer,2,434.97,558 Main Road,Online,TRK97246,Shipped
+ORD20050-2C23279,2023-07,Unknown,Monitor,2,43.67,696 Main Road,Cash,TRK58039,Returned
+ORD20050-0C86481,2023-07,Unknown,Phone,1,171.59,546 Main Road,Unknown,TRK87513,Pending
+ORD20050-1C39550,2025-05,Unknown,Phone,1,558.27,976 Main Road,Online,TRK24120,Delivered
+ORD20050-1C68937,2023-02,Unknown,Laptop,2,425.03,560 Main Road,Cash,TRK31908,Returned
+ORD2005 -1C72533,2024-12,Unknown,Printer,1,376.76,389 Main Road,Debit Card,TRK51288,Delivered
+ORD2005 -1C11415,2024-03,Unknown,Monitor,5,575.24,267 Main Road,Cash,TRK65061,Delivered
+ORD2005 -2C14114,2024-09,Unknown,Desk,3,568.02,856 Main Road,Online,TRK63290,Pending
+ORD2005 -0C64128,2025-02,Unknown,Tablet,3,94.88,533 Main Road,Gift Card,TRK37053,Shipped
+ORD2005 -1C15629,2023-04,Unknown,Printer,3,304.15,492 Main Road,Gift Card,TRK64926,Shipped
+ORD2005 -1C67561,2023-03,Unknown,Phone,3,553.52,160 Main Road,Gift Card,TRK75900,Shipped
+ORD2005 -0C47022,2024-04,Unknown,Monitor,3,166.99,208 Main Road,Cash,TRK28855,Returned
+ORD2005 -0C55205,2024-04,Unknown,Tablet,4,198.35,943 Main Road,Cash,TRK88141,Cancelled
+ORD2005 -1C30686,2025-06,Unknown,Printer,4,403.58,319 Main Road,Online,TRK59807,Pending
+ORD2005 -1C71797,2025-05,Unknown,Laptop,4,464.29,941 Main Road,Debit Card,TRK66010,Returned
+ORD2005 -1C66332,2023-03,Unknown,Monitor,3,635.98,959 Main Road,Cash,TRK27063,Returned
+ORD2005 -2C82318,2024-02,Unknown,Phone,1,528.06,991 Main Road,Unknown,TRK37534,Shipped
+ORD2005 -2C66254,2024-04,Unknown,Chair,1,515.32,740 Main Road,Gift Card,TRK82843,Cancelled
+ORD2005 -1C65083,2025-02,Unknown,Desk,4,657.79,652 Main Road,Unknown,TRK60937,Returned
+ORD2005 -2C44778,2023-10,Unknown,Phone,1,0.0,103 Main Road,Unknown,TRK92617,Returned
+ORD2005 -0C54499,2023-12,Unknown,Monitor,1,668.48,160 Main Road,Debit Card,TRK18061,Shipped
+ORD2005 -2C91201,2024-02,Unknown,Desk,2,46.5,837 Main Road,Cash,TRK63526,Returned
+ORD2005 -1C27202,2024-08,Unknown,Chair,5,653.47,967 Main Road,Unknown,TRK75406,Cancelled
+ORD2005 -2C32011,2025-02,Unknown,Chair,1,628.89,686 Main Road,Unknown,TRK70997,Returned
+ORD2005 -0C21181,2024-04,Unknown,Tablet,2,675.1,938 Main Road,Cash,TRK50363,Pending
+ORD2005 -1C98450,2024-07,Unknown,Chair,4,89.41,613 Main Road,Online,TRK14809,Pending
+ORD2005 -0C64502,2024-07,Unknown,Desk,5,320.01,722 Main Road,Gift Card,TRK14914,Delivered
+ORD2005 -0C47365,2025-05,Unknown,Laptop,2,0.0,369 Main Road,Online,TRK42207,Delivered
+ORD2005 -0C66349,2023-03,Unknown,Desk,1,565.85,715 Main Road,Gift Card,TRK63550,Returned
+ORD2005 -0C73289,2024-06,Unknown,Chair,3,648.59,906 Main Road,Debit Card,TRK70872,Cancelled
+ORD2005 -2C48649,2024-07,Unknown,Monitor,3,68.12,332 Main Road,Online,TRK45821,Cancelled
+ORD2005 -0C18724,2024-06,Unknown,Chair,1,616.1,124 Main Road,Cash,TRK52508,Returned
+ORD2005 -2C68553,2025-03,Unknown,Tablet,3,247.47,385 Main Road,Online,TRK58218,Delivered
+ORD2005 -2C61280,2024-05,Unknown,Phone,3,490.74,100 Main Road,Cash,TRK95487,Shipped
+ORD2005 -1C53277,2025-02,Unknown,Desk,3,531.72,473 Main Road,Gift Card,TRK17653,Delivered
+ORD20054-2C87281,2024-01,Unknown,Laptop,5,648.65,852 Main Road,Online,TRK81765,Pending
+ORD20054-0C69009,2023-08,Unknown,Printer,5,456.06,879 Main Road,Cash,TRK61295,Pending
+ORD20054-1C49726,2023-11,Unknown,Tablet,1,17.98,934 Main Road,Cash,TRK20739,Cancelled
+ORD20054-0C37531,2024-03,Unknown,Desk,5,269.86,354 Main Road,Cash,TRK93877,Shipped
+ORD20054-1C48713,2024-03,Unknown,Printer,5,31.96,373 Main Road,Unknown,TRK96334,Returned
+ORD20054-1C74138,2023-12,Unknown,Monitor,2,98.47,964 Main Road,Cash,TRK74091,Returned
+ORD20054-0C82399,2024-03,Unknown,Monitor,1,158.68,928 Main Road,Unknown,TRK77177,Returned
+ORD20054-2C40427,2023-08,Unknown,Phone,1,613.98,411 Main Road,Online,TRK25392,Delivered
+ORD20054-0C17103,2024-01,Unknown,Printer,3,426.12,922 Main Road,Online,TRK64398,Delivered
+ORD20054-2C34266,2025-02,Unknown,Monitor,4,629.88,550 Main Road,Debit Card,TRK56378,Cancelled
+ORD2005 -2C97485,2023-10,Unknown,Laptop,4,228.91,573 Main Road,Cash,TRK81794,Shipped
+ORD2005 -1C23947,2023-05,Unknown,Laptop,1,120.98,353 Main Road,Debit Card,TRK74812,Delivered
+ORD2005 -3C21665,2023-09,Unknown,Chair,4,425.18,560 Main Road,Online,TRK29890,Returned
+ORD2005 -2C82550,2023-08,Unknown,Phone,2,333.83,828 Main Road,Gift Card,TRK74103,Cancelled
+ORD2005 -3C61943,2025-05,Unknown,Laptop,2,492.9,610 Main Road,Cash,TRK66126,Returned
+ORD2005 -0C88933,2023-01,Unknown,Tablet,1,92.04,333 Main Road,Cash,TRK89306,Shipped
+ORD2005 -2C30923,2023-01,Unknown,Laptop,1,654.27,932 Main Road,Gift Card,TRK82609,Pending
+ORD2005 -2C56969,2023-06,Unknown,Tablet,1,56.2,130 Main Road,Debit Card,TRK40719,Pending
+ORD2005 -1C76766,2024-07,Unknown,Phone,4,628.12,485 Main Road,Online,TRK32052,Delivered
+ORD2005 -1C22981,2024-04,Unknown,Desk,3,157.4,454 Main Road,Debit Card,TRK10115,Cancelled
+ORD2005 -3C33634,2023-01,Unknown,Monitor,4,588.85,524 Main Road,Gift Card,TRK93168,Pending
+ORD2005 -3C96822,2023-01,Unknown,Printer,2,494.78,198 Main Road,Online,TRK89180,Shipped
+ORD2005 -0C76675,2023-10,Unknown,Laptop,3,663.93,922 Main Road,Gift Card,TRK28043,Returned
+ORD2005 -1C12039,2023-12,Unknown,Laptop,1,132.68,844 Main Road,Debit Card,TRK68645,Returned
+ORD2005 -0C93309,2025-04,Unknown,Desk,5,364.28,734 Main Road,Unknown,TRK99446,Cancelled
+ORD2005 -1C62042,2023-05,Unknown,Tablet,5,307.98,214 Main Road,Online,TRK42605,Pending
+ORD2005 -1C83223,2024-04,Unknown,Phone,4,162.71,167 Main Road,Cash,TRK54339,Cancelled
+ORD2005 -3C92575,2024-09,Unknown,Chair,5,492.94,153 Main Road,Cash,TRK53579,Shipped
+ORD2005 -1C29072,2023-03,Unknown,Laptop,2,343.99,312 Main Road,Online,TRK72334,Delivered
+ORD2005 -2C25783,2025-03,Unknown,Desk,5,250.68,672 Main Road,Cash,TRK13289,Shipped
+ORD2005 -2C63727,2024-12,Unknown,Desk,2,362.14,122 Main Road,Debit Card,TRK13611,Pending
+ORD2005 -2C42365,2024-11,Unknown,Tablet,1,214.08,867 Main Road,Gift Card,TRK39563,Returned
+ORD2005 -1C27438,2023-11,Unknown,Printer,1,70.32,341 Main Road,Cash,TRK69125,Returned
+ORD2005 -2C13205,2023-01,Unknown,Chair,5,421.42,522 Main Road,Debit Card,TRK30686,Cancelled
+ORD2005 -2C29685,2024-01,Unknown,Chair,5,384.69,275 Main Road,Unknown,TRK97733,Pending
+ORD2005 -0C74005,2023-06,Unknown,Chair,5,448.15,528 Main Road,Gift Card,TRK61640,Returned
+ORD2005 -2C14457,2024-05,Unknown,Laptop,5,79.08,747 Main Road,Cash,TRK42517,Pending
+ORD2005 -2C77046,2023-01,Unknown,Tablet,4,185.41,967 Main Road,Online,TRK44401,Returned
+ORD2005 -1C50415,2024-10,Unknown,Monitor,5,566.07,587 Main Road,Credit CarD,TRK41345,Delivered
+ORD2005 -0C73999,2023-06,Unknown,Tablet,2,187.88,413 Main Road,Online,TRK67919,Shipped
+ORD20058-1C71076,2023-11,Unknown,Monitor,2,255.99,340 Main Road,Credit CarD,TRK65148,Delivered
+ORD20058-1C44674,2024-11,Unknown,Laptop,1,627.34,942 Main Road,Online,TRK87158,Delivered
+ORD20058-1C15228,2024-02,Unknown,Tablet,3,474.14,558 Main Road,Gift Card,TRK33860,Shipped
+ORD20058-1C27072,2025-06,Unknown,Chair,3,154.37,996 Main Road,Gift Card,TRK29750,Delivered
+ORD20058-2C15257,2025-03,Unknown,Chair,4,145.05,626 Main Road,Online,TRK28779,Delivered
+ORD20058-2C91486,2023-08,Unknown,Tablet,4,67.08,907 Main Road,Cash,TRK79617,Returned
+ORD20058-1C17389,2024-11,Unknown,Monitor,1,522.08,905 Main Road,Gift Card,TRK98857,Returned
+ORD20058-1C18820,2023-06,Unknown,Monitor,5,514.6,347 Main Road,Gift Card,TRK91547,Delivered
+ORD20058-1C61849,2024-12,Unknown,Monitor,4,577.82,811 Main Road,Credit CarD,TRK47613,Delivered
+ORD20058-1C84041,2025-02,Unknown,Laptop,2,500.8,900 Main Road,Cash,TRK84920,Delivered
+ORD20059-1C55757,2023-09,Unknown,Printer,2,461.13,175 Main Road,Gift Card,TRK27356,Returned
+ORD20059-1C18187,2024-11,Unknown,Laptop,1,605.28,470 Main Road,Gift Card,TRK50528,Shipped
+ORD20059-2C42306,2024-04,Unknown,Phone,3,204.27,938 Main Road,Online,TRK15499,Returned
+ORD20059-0C51024,2023-08,Unknown,Monitor,1,489.8,636 Main Road,Gift Card,TRK31375,Shipped
+ORD20059-2C40140,2024-02,Unknown,Phone,5,72.64,598 Main Road,Unknown,TRK12671,Cancelled
+ORD20059-1C72596,2025-01,Unknown,Printer,2,385.16,491 Main Road,Online,TRK83870,Pending
+ORD20059-1C91805,2023-06,Unknown,Desk,3,606.41,653 Main Road,Debit Card,TRK34504,Returned
+ORD20059-2C40538,2024-11,Unknown,Desk,2,211.82,700 Main Road,Gift Card,TRK29821,Cancelled
+ORD20059-2C60329,2024-04,Unknown,Desk,5,495.35,826 Main Road,Unknown,TRK59069,Pending
+ORD20059-3C28740,2023-06,Unknown,Chair,3,556.99,123 Main Road,Online,TRK33642,Cancelled
+ORD20060-2C87051,2023-05,Unknown,Printer,1,72.31,460 Main Road,Gift Card,TRK82056,Cancelled
+ORD20060-0C12479,2023-10,Unknown,Monitor,5,24.82,529 Main Road,Unknown,TRK73935,Shipped
+ORD20060-0C35852,2024-03,Unknown,Tablet,4,26.04,982 Main Road,Online,TRK64660,Pending
+ORD20060-0C26223,2024-10,Unknown,Tablet,1,657.07,800 Main Road,Cash,TRK50900,Pending
+ORD20060-2C99214,2025-06,Unknown,Chair,3,32.62,252 Main Road,Debit Card,TRK81368,Delivered
+ORD20060-1C49605,2024-05,Unknown,Monitor,2,228.91,892 Main Road,Debit Card,TRK95620,Shipped
+ORD20060-0C85018,2024-11,Unknown,Laptop,3,274.75,783 Main Road,Cash,TRK54128,Cancelled
+ORD20060-3C96434,2025-05,Unknown,Printer,4,634.05,282 Main Road,Cash,TRK56730,Shipped
+ORD20060-2C32956,2024-07,Unknown,Laptop,5,543.16,788 Main Road,Online,TRK73140,Cancelled
+ORD20060-2C41137,2025-01,Unknown,Chair,3,449.13,809 Main Road,Cash,TRK52732,Returned
+ORD2006 -1C60361,2024-06,Unknown,Desk,5,389.62,623 Main Road,Cash,TRK83566,Returned
+ORD2006 -2C36688,2023-04,Unknown,Desk,1,305.17,700 Main Road,Gift Card,TRK35720,Returned
+ORD2006 -0C51811,2023-06,Unknown,Chair,3,445.12,339 Main Road,Gift Card,TRK82377,Cancelled
+ORD2006 -1C62405,2024-12,Unknown,Laptop,2,230.36,154 Main Road,Online,TRK14721,Returned
+ORD2006 -0C77363,2024-03,Unknown,Phone,1,96.81,807 Main Road,Gift Card,TRK12439,Cancelled
+ORD2006 -0C97218,2025-03,Unknown,Monitor,5,460.14,252 Main Road,Unknown,TRK52632,Returned
+ORD2006 -1C43919,2024-10,Unknown,Tablet,3,601.6,984 Main Road,Unknown,TRK73113,Cancelled
+ORD2006 -0C57093,2024-02,Unknown,Tablet,3,184.47,834 Main Road,Online,TRK75469,Cancelled
+ORD2006 -0C50565,2024-09,Unknown,Tablet,1,411.34,399 Main Road,Debit Card,TRK97981,Returned
+ORD2006 -1C38845,2024-07,Unknown,Laptop,1,532.89,764 Main Road,Gift Card,TRK47637,Pending
+ORD2006 -2C84834,2024-03,Unknown,Tablet,3,136.34,866 Main Road,Debit Card,TRK90136,Returned
+ORD2006 -2C37455,2023-10,Unknown,Phone,5,476.01,146 Main Road,Credit CarD,TRK82685,Delivered
+ORD2006 -0C27078,2024-11,Unknown,Desk,5,236.38,128 Main Road,Unknown,TRK89314,Returned
+ORD2006 -1C91941,2023-06,Unknown,Printer,3,0.0,269 Main Road,Gift Card,TRK21330,Cancelled
+ORD2006 -1C25967,2024-01,Unknown,Tablet,5,341.96,747 Main Road,Debit Card,TRK88559,Delivered
+ORD2006 -2C22123,2023-09,Unknown,Tablet,1,672.89,519 Main Road,Unknown,TRK43250,Pending
+ORD2006 -0C45671,2024-03,Unknown,Tablet,2,657.48,769 Main Road,Online,TRK18179,Shipped
+ORD2006 -0C53334,2023-08,Unknown,Chair,3,498.68,879 Main Road,Online,TRK31724,Returned
+ORD2006 -2C18717,2023-03,Unknown,Printer,5,558.63,861 Main Road,Cash,TRK58568,Pending
+ORD2006 -0C50137,2023-07,Unknown,Phone,3,19.73,840 Main Road,Online,TRK91836,Pending
+ORD2006 -2C51481,2023-06,Unknown,Monitor,5,248.84,140 Main Road,Debit Card,TRK33437,Cancelled
+ORD2006 -3C99128,2024-08,Unknown,Chair,3,46.11,360 Main Road,Gift Card,TRK32426,Returned
+ORD2006 -0C67260,2023-05,Unknown,Laptop,5,678.16,463 Main Road,Gift Card,TRK38229,Delivered
+ORD2006 -1C79533,2024-04,Unknown,Laptop,5,601.72,921 Main Road,Gift Card,TRK54711,Cancelled
+ORD2006 -2C66906,2024-04,Unknown,Printer,2,259.32,117 Main Road,Gift Card,TRK31633,Delivered
+ORD2006 -1C12818,2023-12,Unknown,Chair,3,63.68,434 Main Road,Cash,TRK40879,Returned
+ORD2006 -0C60384,2023-10,Unknown,Laptop,4,371.07,336 Main Road,Cash,TRK92080,Cancelled
+ORD2006 -2C92294,2024-09,Unknown,Chair,4,306.35,784 Main Road,Gift Card,TRK23585,Shipped
+ORD2006 -1C66840,2023-10,Unknown,Tablet,4,578.27,547 Main Road,Online,TRK76929,Delivered
+ORD2006 -2C22534,2023-01,Unknown,Chair,1,529.19,391 Main Road,Cash,TRK17415,Cancelled
+ORD20064-2C46509,2024-02,Unknown,Chair,2,587.49,647 Main Road,Gift Card,TRK24241,Returned
+ORD20064-3C71680,2024-06,Unknown,Printer,4,567.57,814 Main Road,Debit Card,TRK47386,Pending
+ORD20064-2C15063,2024-04,Unknown,Chair,5,85.22,527 Main Road,Unknown,TRK10329,Cancelled
+ORD20064-2C77122,2024-08,Unknown,Laptop,1,438.37,647 Main Road,Cash,TRK75814,Cancelled
+ORD20064-1C86524,2023-11,Unknown,Chair,2,366.23,961 Main Road,Cash,TRK62490,Shipped
+ORD20064-0C82990,2023-01,Unknown,Laptop,2,150.05,727 Main Road,Unknown,TRK68574,Cancelled
+ORD20064-2C98761,2023-10,Unknown,Chair,4,498.51,804 Main Road,Debit Card,TRK43262,Shipped
+ORD20064-2C54409,2025-04,Unknown,Desk,3,339.39,667 Main Road,Cash,TRK67671,Returned
+ORD20064-1C89674,2025-01,Unknown,Monitor,2,575.83,182 Main Road,Online,TRK45902,Delivered
+ORD20064-2C45899,2023-12,Unknown,Monitor,2,642.98,153 Main Road,Debit Card,TRK32932,Returned
+ORD2006 -1C74499,2023-05,Unknown,Desk,2,372.23,518 Main Road,Gift Card,TRK93767,Delivered
+ORD2006 -1C81192,2024-11,Unknown,Chair,3,646.34,429 Main Road,Debit Card,TRK76931,Pending
+ORD2006 -0C71473,2024-06,Unknown,Chair,5,341.84,328 Main Road,Online,TRK94857,Shipped
+ORD2006 -2C59338,2024-02,Unknown,Printer,3,690.3,747 Main Road,Unknown,TRK12902,Shipped
+ORD2006 -1C62661,2023-06,Unknown,Tablet,3,382.37,863 Main Road,Debit Card,TRK25748,Returned
+ORD2006 -1C22101,2023-03,Unknown,Chair,2,132.6,262 Main Road,Debit Card,TRK70711,Cancelled
+ORD2006 -1C51404,2024-01,Unknown,Monitor,2,189.06,835 Main Road,Gift Card,TRK85682,Shipped
+ORD2006 -2C19384,2023-12,Unknown,Tablet,4,87.79,532 Main Road,Cash,TRK33207,Cancelled
+ORD2006 -1C86864,2025-04,Unknown,Printer,2,46.36,670 Main Road,Gift Card,TRK15323,Returned
+ORD2006 -2C24301,2024-10,Unknown,Phone,2,642.04,964 Main Road,Gift Card,TRK55000,Delivered
+ORD2006 -1C43842,2024-10,Unknown,Chair,2,651.57,933 Main Road,Debit Card,TRK54084,Shipped
+ORD2006 -2C63657,2025-02,Unknown,Tablet,3,424.89,116 Main Road,Debit Card,TRK86378,Cancelled
+ORD2006 -2C98332,2023-01,Unknown,Laptop,3,438.89,985 Main Road,Cash,TRK85744,Returned
+ORD2006 -1C59774,2024-04,Unknown,Monitor,1,72.6,941 Main Road,Debit Card,TRK87635,Cancelled
+ORD2006 -1C14847,2024-12,Unknown,Laptop,4,194.75,188 Main Road,Cash,TRK46492,Shipped
+ORD2006 -0C83653,2023-05,Unknown,Tablet,4,231.26,253 Main Road,Online,TRK32619,Shipped
+ORD2006 -3C35711,2024-08,Unknown,Monitor,4,327.12,788 Main Road,Unknown,TRK45281,Cancelled
+ORD2006 -0C10477,2023-05,Unknown,Laptop,1,466.42,172 Main Road,Gift Card,TRK41505,Pending
+ORD2006 -0C61257,2024-07,Unknown,Monitor,2,253.67,981 Main Road,Cash,TRK25226,Returned
+ORD2006 -0C60547,2023-02,Unknown,Desk,1,0.0,812 Main Road,Debit Card,TRK65694,Cancelled
+ORD2006 -1C14576,2024-04,Unknown,Desk,4,539.2,747 Main Road,Unknown,TRK21637,Pending
+ORD2006 -1C49282,2023-06,Unknown,Chair,5,50.74,737 Main Road,Gift Card,TRK88653,Cancelled
+ORD2006 -0C14017,2023-05,Unknown,Phone,2,624.16,984 Main Road,Debit Card,TRK71009,Shipped
+ORD2006 -2C46504,2023-02,Unknown,Tablet,2,372.92,131 Main Road,Credit CarD,TRK95024,Delivered
+ORD2006 -0C56928,2024-01,Unknown,Laptop,4,358.75,860 Main Road,Gift Card,TRK57792,Delivered
+ORD2006 -0C97749,2024-08,Unknown,Desk,3,342.02,906 Main Road,Debit Card,TRK90233,Pending
+ORD2006 -2C90431,2025-06,Unknown,Laptop,2,422.34,985 Main Road,Unknown,TRK44151,Cancelled
+ORD2006 -0C56722,2025-04,Unknown,Tablet,5,22.07,179 Main Road,Online,TRK78778,Cancelled
+ORD2006 -2C40863,2024-11,Unknown,Chair,3,163.13,457 Main Road,Gift Card,TRK20553,Shipped
+ORD2006 -0C40798,2023-02,Unknown,Tablet,3,360.66,304 Main Road,Online,TRK66106,Returned
+ORD20068-2C16702,2023-08,Unknown,Monitor,3,463.39,694 Main Road,Unknown,TRK16953,Returned
+ORD20068-3C38262,2024-01,Unknown,Tablet,1,155.27,548 Main Road,Debit Card,TRK47300,Shipped
+ORD20068-2C50274,2023-07,Unknown,Monitor,3,509.42,449 Main Road,Unknown,TRK91729,Cancelled
+ORD20068-1C91591,2025-05,Unknown,Desk,4,652.48,887 Main Road,Cash,TRK23554,Pending
+ORD20068-2C96583,2024-09,Unknown,Printer,4,34.84,288 Main Road,Unknown,TRK64353,Shipped
+ORD20068-0C64579,2025-02,Unknown,Desk,1,234.37,638 Main Road,Debit Card,TRK10276,Shipped
+ORD20068-0C41903,2023-10,Unknown,Desk,3,53.6,525 Main Road,Cash,TRK59112,Pending
+ORD20068-1C19742,2023-09,Unknown,Tablet,1,332.09,408 Main Road,Gift Card,TRK68845,Returned
+ORD20068-0C20077,2024-03,Unknown,Monitor,4,593.22,154 Main Road,Unknown,TRK36415,Cancelled
+ORD20068-2C13186,2023-08,Unknown,Tablet,2,444.84,787 Main Road,Online,TRK56967,Shipped
+ORD20069-1C29318,2024-07,Unknown,Monitor,1,24.48,128 Main Road,Gift Card,TRK88666,Returned
+ORD20069-2C36137,2024-11,Unknown,Laptop,3,239.08,396 Main Road,Cash,TRK57376,Shipped
+ORD20069-2C25534,2023-01,Unknown,Desk,5,196.84,319 Main Road,Credit CarD,TRK68347,Delivered
+ORD20069-1C62070,2025-03,Unknown,Monitor,1,176.58,674 Main Road,Debit Card,TRK10267,Returned
+ORD20069-0C92049,2023-10,Unknown,Printer,4,666.52,619 Main Road,Cash,TRK32287,Shipped
+ORD20069-2C52604,2024-11,Unknown,Printer,5,101.3,553 Main Road,Online,TRK48839,Shipped
+ORD20069-0C22429,2023-07,Unknown,Chair,4,151.2,965 Main Road,Gift Card,TRK38572,Pending
+ORD20069-0C27430,2025-02,Unknown,Printer,5,94.85,788 Main Road,Cash,TRK45025,Shipped
+ORD20069-0C44366,2023-01,Unknown,Laptop,2,388.22,169 Main Road,Cash,TRK48658,Delivered
+ORD20069-1C36813,2023-11,Unknown,Laptop,3,614.15,897 Main Road,Gift Card,TRK84088,Cancelled
+ORD20070-2C40201,2024-09,Unknown,Laptop,2,92.91,555 Main Road,Cash,TRK30198,Returned
+ORD20070-2C75456,2024-06,Unknown,Monitor,3,92.22,115 Main Road,Credit CarD,TRK90519,Delivered
+ORD20070-0C33315,2024-06,Unknown,Printer,3,562.55,154 Main Road,Debit Card,TRK43589,Returned
+ORD20070-2C89336,2023-03,Unknown,Desk,1,92.79,799 Main Road,Cash,TRK47665,Pending
+ORD20070-0C96034,2023-06,Unknown,Desk,4,30.27,819 Main Road,Online,TRK87261,Delivered
+ORD20070-3C50114,2025-03,Unknown,Monitor,2,49.08,420 Main Road,Debit Card,TRK20214,Returned
+ORD20070-0C85330,2025-03,Unknown,Desk,5,228.09,969 Main Road,Gift Card,TRK97693,Returned
+ORD20070-0C31761,2024-11,Unknown,Chair,4,650.04,989 Main Road,Gift Card,TRK17628,Cancelled
+ORD20070-0C25268,2025-03,Unknown,Printer,1,665.11,788 Main Road,Cash,TRK20481,Pending
+ORD20070-0C17132,2024-12,Unknown,Desk,1,386.03,855 Main Road,Online,TRK37504,Pending
+ORD2007 -2C48790,2024-07,Unknown,Laptop,5,21.54,113 Main Road,Gift Card,TRK19086,Returned
+ORD2007 -0C61070,2024-07,Unknown,Tablet,2,475.78,632 Main Road,Online,TRK90764,Shipped
+ORD2007 -0C56969,2024-01,Unknown,Tablet,2,68.4,993 Main Road,Gift Card,TRK10513,Pending
+ORD2007 -2C65056,2025-06,Unknown,Tablet,4,532.49,638 Main Road,Online,TRK31705,Cancelled
+ORD2007 -2C84888,2023-04,Unknown,Laptop,1,51.73,278 Main Road,Debit Card,TRK23612,Pending
+ORD2007 -2C68266,2024-07,Unknown,Printer,3,653.63,281 Main Road,Online,TRK96161,Delivered
+ORD2007 -1C84115,2024-06,Unknown,Chair,3,454.29,891 Main Road,Unknown,TRK25466,Pending
+ORD2007 -1C50087,2023-10,Unknown,Chair,3,122.11,707 Main Road,Online,TRK31143,Delivered
+ORD2007 -0C16790,2023-04,Unknown,Laptop,4,64.74,718 Main Road,Gift Card,TRK91791,Cancelled
+ORD2007 -2C46920,2024-01,Unknown,Laptop,2,681.06,703 Main Road,Debit Card,TRK86403,Shipped
+ORD2007 -2C12740,2023-09,Unknown,Desk,5,128.95,305 Main Road,Cash,TRK98506,Pending
+ORD2007 -1C46557,2024-03,Unknown,Desk,2,118.59,890 Main Road,Credit CarD,TRK56110,Delivered
+ORD2007 -1C58156,2024-11,Unknown,Printer,1,95.1,516 Main Road,Gift Card,TRK49719,Pending
+ORD2007 -0C14455,2023-12,Unknown,Desk,3,54.95,385 Main Road,Cash,TRK50933,Returned
+ORD2007 -1C63150,2024-10,Unknown,Printer,3,136.97,326 Main Road,Unknown,TRK19348,Returned
+ORD2007 -1C95269,2023-03,Unknown,Chair,2,194.85,372 Main Road,Gift Card,TRK45670,Returned
+ORD2007 -2C18105,2024-10,Unknown,Laptop,4,583.02,338 Main Road,Online,TRK94006,Delivered
+ORD2007 -2C29063,2024-09,Unknown,Chair,5,95.75,379 Main Road,Online,TRK92745,Shipped
+ORD2007 -2C10154,2024-07,Unknown,Desk,4,325.76,827 Main Road,Gift Card,TRK79793,Shipped
+ORD2007 -0C36997,2023-09,Unknown,Phone,4,186.41,819 Main Road,Gift Card,TRK92794,Pending
+ORD2007 -2C77357,2025-02,Unknown,Phone,1,474.6,407 Main Road,Debit Card,TRK91943,Delivered
+ORD2007 -0C71310,2024-06,Unknown,Printer,5,584.46,308 Main Road,Unknown,TRK48292,Returned
+ORD2007 -0C80987,2025-03,Unknown,Laptop,1,132.05,787 Main Road,Online,TRK42187,Delivered
+ORD2007 -0C90757,2023-12,Unknown,Tablet,4,494.84,694 Main Road,Cash,TRK87991,Returned
+ORD2007 -2C51898,2024-01,Unknown,Printer,4,224.61,630 Main Road,Unknown,TRK19767,Returned
+ORD2007 -2C94508,2024-06,Unknown,Monitor,4,44.07,359 Main Road,Debit Card,TRK13443,Pending
+ORD2007 -0C59441,2024-02,Unknown,Monitor,5,418.53,696 Main Road,Unknown,TRK66186,Pending
+ORD2007 -0C91029,2024-01,Unknown,Phone,4,532.87,972 Main Road,Cash,TRK25501,Pending
+ORD2007 -0C96261,2025-06,Unknown,Phone,2,485.37,264 Main Road,Unknown,TRK44998,Shipped
+ORD2007 -1C35123,2024-06,Unknown,Phone,4,386.73,513 Main Road,Cash,TRK58979,Delivered
+ORD20074-2C10892,2024-07,Unknown,Desk,2,377.47,433 Main Road,Cash,TRK76154,Pending
+ORD20074-2C99683,2025-01,Unknown,Monitor,5,332.64,945 Main Road,Gift Card,TRK87305,Delivered
+ORD20074-3C41974,2024-11,Unknown,Laptop,3,699.93,726 Main Road,Cash,TRK48051,Returned
+ORD20074-3C23978,2024-09,Unknown,Monitor,1,576.35,549 Main Road,Gift Card,TRK87090,Returned
+ORD20074-1C10642,2024-06,Unknown,Tablet,2,461.37,200 Main Road,Cash,TRK98725,Delivered
+ORD20074-0C73813,2023-03,Unknown,Printer,4,111.3,364 Main Road,Debit Card,TRK89906,Pending
+ORD20074-2C32183,2025-02,Unknown,Desk,3,661.89,551 Main Road,Online,TRK76287,Cancelled
+ORD20074-1C54277,2025-03,Unknown,Tablet,2,259.58,940 Main Road,Debit Card,TRK26500,Delivered
+ORD20074-1C56553,2024-07,Unknown,Tablet,3,70.81,249 Main Road,Unknown,TRK37667,Shipped
+ORD20074-1C17551,2025-04,Unknown,Laptop,1,518.39,997 Main Road,Debit Card,TRK88797,Pending
+ORD2007 -1C14737,2023-01,Unknown,Tablet,4,145.41,637 Main Road,Unknown,TRK10295,Returned
+ORD2007 -2C35168,2023-01,Unknown,Tablet,2,599.86,455 Main Road,Gift Card,TRK76960,Pending
+ORD2007 -0C82217,2024-10,Unknown,Phone,4,429.37,299 Main Road,Credit CarD,TRK33305,Delivered
+ORD2007 -2C42270,2024-04,Unknown,Phone,2,241.49,864 Main Road,Debit Card,TRK72697,Returned
+ORD2007 -3C48846,2025-05,Unknown,Printer,2,452.05,983 Main Road,Unknown,TRK52804,Returned
+ORD2007 -1C54160,2023-06,Unknown,Desk,3,336.71,658 Main Road,Unknown,TRK60515,Pending
+ORD2007 -2C14080,2024-06,Unknown,Phone,1,283.69,202 Main Road,Gift Card,TRK93163,Shipped
+ORD2007 -2C81074,2024-02,Unknown,Desk,1,157.72,597 Main Road,Debit Card,TRK91105,Delivered
+ORD2007 -2C69021,2023-03,Unknown,Tablet,3,624.84,917 Main Road,Unknown,TRK57148,Cancelled
+ORD2007 -2C96283,2023-07,Unknown,Desk,3,308.01,366 Main Road,Cash,TRK91784,Pending
+ORD2007 -1C96636,2025-02,Unknown,Desk,1,39.56,283 Main Road,Debit Card,TRK73324,Cancelled
+ORD2007 -0C37235,2023-06,Unknown,Desk,4,37.76,217 Main Road,Debit Card,TRK67789,Delivered
+ORD2007 -1C12444,2024-09,Unknown,Phone,3,76.96,611 Main Road,Cash,TRK97621,Returned
+ORD2007 -0C79142,2023-04,Unknown,Laptop,1,569.96,533 Main Road,Online,TRK30915,Delivered
+ORD2007 -1C35983,2024-03,Unknown,Laptop,5,627.43,806 Main Road,Unknown,TRK14016,Cancelled
+ORD2007 -0C36150,2023-10,Unknown,Laptop,2,534.91,281 Main Road,Debit Card,TRK96249,Returned
+ORD2007 -2C91454,2023-01,Unknown,Printer,2,278.88,494 Main Road,Debit Card,TRK99985,Pending
+ORD2007 -1C19368,2025-04,Unknown,Tablet,2,323.22,517 Main Road,Credit CarD,TRK80436,Delivered
+ORD2007 -0C35987,2023-09,Unknown,Tablet,5,653.46,165 Main Road,Cash,TRK28918,Cancelled
+ORD2007 -0C13366,2023-07,Unknown,Printer,4,678.55,568 Main Road,Cash,TRK98691,Delivered
+ORD2007 -1C72166,2024-02,Unknown,Desk,1,314.38,227 Main Road,Online,TRK67733,Returned
+ORD2007 -1C20357,2024-06,Unknown,Phone,3,692.44,272 Main Road,Debit Card,TRK82236,Cancelled
+ORD2007 -2C33802,2024-07,Unknown,Monitor,1,604.87,461 Main Road,Online,TRK25799,Delivered
+ORD2007 -2C99205,2025-06,Unknown,Phone,2,512.33,415 Main Road,Cash,TRK48904,Cancelled
+ORD2007 -1C29701,2025-04,Unknown,Chair,3,20.54,257 Main Road,Unknown,TRK42266,Cancelled
+ORD2007 -0C73941,2023-03,Unknown,Phone,2,625.22,569 Main Road,Online,TRK22051,Cancelled
+ORD2007 -2C69168,2023-08,Unknown,Tablet,1,21.19,482 Main Road,Cash,TRK10446,Returned
+ORD2007 -2C66116,2025-03,Unknown,Chair,5,64.49,633 Main Road,Online,TRK41967,Cancelled
+ORD2007 -2C85059,2023-04,Unknown,Laptop,4,246.85,316 Main Road,Unknown,TRK56503,Shipped
+ORD2007 -0C18076,2023-12,Unknown,Phone,3,588.74,751 Main Road,Debit Card,TRK26661,Pending
+ORD20078-3C41284,2024-03,Unknown,Laptop,4,184.48,661 Main Road,Online,TRK73613,Cancelled
+ORD20078-1C43524,2024-01,Unknown,Phone,5,524.26,934 Main Road,Gift Card,TRK51479,Delivered
+ORD20078-1C58063,2024-08,Unknown,Monitor,2,493.63,167 Main Road,Online,TRK50548,Returned
+ORD20078-2C19937,2025-05,Unknown,Printer,1,438.34,281 Main Road,Gift Card,TRK46990,Returned
+ORD20078-1C21191,2025-05,Unknown,Laptop,1,325.81,232 Main Road,Unknown,TRK85771,Pending
+ORD20078-2C45862,2023-07,Unknown,Chair,1,176.1,342 Main Road,Unknown,TRK53089,Pending
+ORD20078-2C39130,2023-08,Unknown,Chair,5,45.31,774 Main Road,Online,TRK99583,Cancelled
+ORD20078-1C18167,2024-03,Unknown,Desk,4,221.96,193 Main Road,Cash,TRK36841,Delivered
+ORD20078-0C47307,2023-11,Unknown,Chair,2,601.43,761 Main Road,Online,TRK43516,Pending
+ORD20078-1C57276,2023-08,Unknown,Tablet,5,691.28,183 Main Road,Online,TRK75899,Delivered
+ORD20079-1C38928,2024-09,Unknown,Laptop,4,417.89,302 Main Road,Gift Card,TRK96636,Pending
+ORD20079-1C49710,2024-01,Unknown,Chair,4,409.28,956 Main Road,Cash,TRK92591,Pending
+ORD20079-1C41709,2023-06,Unknown,Desk,2,356.35,746 Main Road,Debit Card,TRK90995,Returned
+ORD20079-1C91255,2024-04,Unknown,Chair,5,170.22,769 Main Road,Debit Card,TRK69599,Delivered
+ORD20079-0C76653,2023-03,Unknown,Printer,4,384.85,988 Main Road,Online,TRK77052,Delivered
+ORD20079-2C95667,2024-11,Unknown,Laptop,4,115.77,586 Main Road,Online,TRK41266,Pending
+ORD20079-2C33313,2025-04,Unknown,Phone,3,579.55,882 Main Road,Gift Card,TRK13349,Returned
+ORD20079-2C36825,2023-02,Unknown,Laptop,2,438.76,426 Main Road,Debit Card,TRK72557,Returned
+ORD20079-1C20861,2025-05,Unknown,Phone,5,488.35,968 Main Road,Debit Card,TRK89372,Returned
+ORD20079-1C26364,2023-04,Unknown,Laptop,4,328.56,803 Main Road,Debit Card,TRK78924,Returned
+ORD20080-2C34686,2025-03,Unknown,Tablet,1,68.39,412 Main Road,Online,TRK99468,Returned
+ORD20080-0C97593,2023-05,Unknown,Printer,4,595.62,738 Main Road,Debit Card,TRK58443,Pending
+ORD20080-1C84331,2024-02,Unknown,Chair,5,644.64,205 Main Road,Gift Card,TRK34440,Cancelled
+ORD20080-2C88775,2023-08,Unknown,Monitor,5,397.81,223 Main Road,Debit Card,TRK45098,Returned
+ORD20080-0C76362,2024-01,Unknown,Chair,3,236.5,916 Main Road,Online,TRK11868,Delivered
+ORD20080-1C59278,2024-10,Unknown,Laptop,5,472.01,178 Main Road,Gift Card,TRK14590,Cancelled
+ORD20080-0C55819,2023-09,Unknown,Chair,5,253.75,740 Main Road,Online,TRK13775,Pending
+ORD20080-1C82344,2024-11,Unknown,Monitor,3,676.21,260 Main Road,Online,TRK70957,Delivered
+ORD20080-1C65565,2024-02,Unknown,Desk,3,134.05,192 Main Road,Unknown,TRK80383,Shipped
+ORD20080-0C80416,2024-04,Unknown,Desk,5,217.43,752 Main Road,Debit Card,TRK54385,Shipped
+ORD2008 -3C23637,2023-05,Unknown,Tablet,1,553.56,644 Main Road,Unknown,TRK16749,Cancelled
+ORD2008 -0C24769,2023-11,Unknown,Laptop,2,28.55,864 Main Road,Gift Card,TRK44538,Shipped
+ORD2008 -2C81547,2024-01,Unknown,Phone,2,255.26,803 Main Road,Unknown,TRK88437,Cancelled
+ORD2008 -1C12813,2025-03,Unknown,Laptop,5,292.54,263 Main Road,Debit Card,TRK36131,Cancelled
+ORD2008 -1C50732,2024-12,Unknown,Chair,4,147.51,979 Main Road,Debit Card,TRK21082,Pending
+ORD2008 -0C41320,2024-08,Unknown,Printer,3,569.84,920 Main Road,Gift Card,TRK77539,Cancelled
+ORD2008 -2C55286,2024-02,Unknown,Tablet,5,574.79,497 Main Road,Unknown,TRK39058,Pending
+ORD2008 -0C87994,2023-10,Unknown,Chair,4,598.19,430 Main Road,Credit CarD,TRK98883,Delivered
+ORD2008 -0C25580,2023-03,Unknown,Phone,4,390.84,860 Main Road,Unknown,TRK58781,Cancelled
+ORD2008 -2C66196,2024-09,Unknown,Phone,2,398.45,650 Main Road,Debit Card,TRK38104,Cancelled
+ORD2008 -2C35377,2023-05,Unknown,Phone,5,623.81,171 Main Road,Cash,TRK17342,Returned
+ORD2008 -1C40771,2024-12,Unknown,Laptop,4,174.49,259 Main Road,Credit CarD,TRK56310,Delivered
+ORD2008 -1C20624,2025-03,Unknown,Phone,1,479.56,923 Main Road,Gift Card,TRK45123,Returned
+ORD2008 -0C27070,2024-10,Unknown,Laptop,4,653.13,973 Main Road,Unknown,TRK83842,Shipped
+ORD2008 -2C18826,2023-08,Unknown,Monitor,3,481.1,664 Main Road,Unknown,TRK12530,Returned
+ORD2008 -2C23899,2025-03,Unknown,Desk,5,271.69,543 Main Road,Online,TRK88914,Returned
+ORD2008 -0C43249,2025-03,Unknown,Printer,3,463.81,283 Main Road,Online,TRK32469,Returned
+ORD2008 -2C95856,2023-05,Unknown,Tablet,2,639.88,432 Main Road,Cash,TRK58829,Delivered
+ORD2008 -2C86266,2024-07,Unknown,Chair,4,404.58,510 Main Road,Cash,TRK64576,Shipped
+ORD2008 -0C39551,2023-02,Unknown,Monitor,1,76.93,685 Main Road,Debit Card,TRK68358,Delivered
+ORD2008 -1C90310,2024-12,Unknown,Tablet,4,190.64,853 Main Road,Cash,TRK70028,Delivered
+ORD2008 -1C20124,2023-12,Unknown,Printer,2,88.73,140 Main Road,Online,TRK61346,Pending
+ORD2008 -1C63372,2024-03,Unknown,Chair,5,485.71,903 Main Road,Online,TRK14661,Pending
+ORD2008 -1C90595,2025-03,Unknown,Phone,5,78.29,508 Main Road,Unknown,TRK96573,Shipped
+ORD2008 -1C98483,2024-04,Unknown,Printer,5,22.14,456 Main Road,Cash,TRK22084,Returned
+ORD2008 -2C16429,2024-03,Unknown,Desk,1,679.65,390 Main Road,Debit Card,TRK73888,Shipped
+ORD2008 -0C31810,2023-02,Unknown,Phone,1,178.44,328 Main Road,Unknown,TRK58725,Cancelled
+ORD2008 -1C88029,2025-06,Unknown,Chair,5,655.55,282 Main Road,Online,TRK59701,Delivered
+ORD2008 -1C57798,2024-04,Unknown,Desk,4,577.08,384 Main Road,Online,TRK68797,Pending
+ORD2008 -2C82858,2023-08,Unknown,Chair,3,197.97,551 Main Road,Online,TRK90618,Cancelled
+ORD20084-1C60699,2024-01,Unknown,Chair,3,411.95,672 Main Road,Credit CarD,TRK88660,Delivered
+ORD20084-1C94658,2024-09,Unknown,Printer,2,443.22,742 Main Road,Credit CarD,TRK51732,Delivered
+ORD20084-0C78305,2025-05,Unknown,Laptop,3,364.14,396 Main Road,Online,TRK88312,Pending
+ORD20084-1C43538,2025-05,Unknown,Desk,3,430.06,534 Main Road,Gift Card,TRK20961,Cancelled
+ORD20084-0C47486,2024-12,Unknown,Chair,1,320.92,883 Main Road,Online,TRK75984,Returned
+ORD20084-0C24212,2023-10,Unknown,Phone,3,107.36,808 Main Road,Gift Card,TRK68894,Delivered
+ORD20084-0C24765,2024-07,Unknown,Desk,2,359.86,646 Main Road,Debit Card,TRK43977,Cancelled
+ORD20084-1C48176,2024-11,Unknown,Printer,4,434.23,670 Main Road,Online,TRK90560,Shipped
+ORD20084-0C54675,2023-01,Unknown,Chair,2,645.85,634 Main Road,Online,TRK18049,Shipped
+ORD20084-0C16675,2025-06,Unknown,Printer,4,214.35,664 Main Road,Debit Card,TRK12756,Cancelled
+ORD2008 -2C38557,2025-04,Unknown,Monitor,3,638.5,890 Main Road,Debit Card,TRK14832,Cancelled
+ORD2008 -1C80183,2023-12,Unknown,Laptop,1,365.57,146 Main Road,Online,TRK20814,Cancelled
+ORD2008 -2C39530,2024-10,Unknown,Desk,3,568.05,618 Main Road,Gift Card,TRK69000,Pending
+ORD2008 -1C10002,2023-10,Unknown,Printer,3,490.01,894 Main Road,Cash,TRK94641,Returned
+ORD2008 -1C56938,2025-06,Unknown,Laptop,3,372.6,356 Main Road,Credit CarD,TRK67735,Delivered
+ORD2008 -2C41331,2023-05,Unknown,Monitor,5,240.61,785 Main Road,Unknown,TRK94198,Shipped
+ORD2008 -0C94698,2024-06,Unknown,Phone,1,586.62,871 Main Road,Debit Card,TRK95768,Shipped
+ORD2008 -1C56506,2024-03,Unknown,Phone,3,257.84,185 Main Road,Online,TRK86808,Delivered
+ORD2008 -2C22167,2023-08,Unknown,Tablet,5,435.66,891 Main Road,Online,TRK70269,Pending
+ORD2008 -2C11127,2024-08,Unknown,Chair,5,261.33,154 Main Road,Unknown,TRK73285,Returned
+ORD2008 -2C69542,2024-01,Unknown,Printer,1,422.54,876 Main Road,Cash,TRK20746,Delivered
+ORD2008 -1C93276,2023-03,Unknown,Desk,5,330.45,230 Main Road,Gift Card,TRK44165,Shipped
+ORD2008 -0C37969,2023-12,Unknown,Desk,3,120.82,799 Main Road,Unknown,TRK69852,Shipped
+ORD2008 -2C98276,2024-05,Unknown,Phone,1,14.06,471 Main Road,Unknown,TRK74207,Pending
+ORD2008 -0C14240,2023-05,Unknown,Desk,1,491.11,592 Main Road,Credit CarD,TRK58095,Delivered
+ORD2008 -3C72241,2023-04,Unknown,Monitor,4,677.37,156 Main Road,Cash,TRK76270,Pending
+ORD2008 -2C39664,2024-07,Unknown,Desk,5,189.25,693 Main Road,Debit Card,TRK39917,Cancelled
+ORD2008 -2C53252,2024-05,Unknown,Printer,4,142.58,351 Main Road,Cash,TRK65831,Delivered
+ORD2008 -2C70452,2024-06,Unknown,Monitor,4,316.32,309 Main Road,Debit Card,TRK42985,Delivered
+ORD2008 -1C29905,2024-03,Unknown,Desk,2,533.95,790 Main Road,Online,TRK16788,Delivered
+ORD2008 -0C78725,2025-06,Unknown,Phone,4,470.09,541 Main Road,Debit Card,TRK72001,Delivered
+ORD2008 -1C93768,2024-05,Unknown,Tablet,3,324.3,720 Main Road,Debit Card,TRK22024,Pending
+ORD2008 -1C59169,2023-07,Unknown,Chair,4,629.34,172 Main Road,Cash,TRK90883,Shipped
+ORD2008 -1C53488,2024-05,Unknown,Desk,3,136.84,448 Main Road,Cash,TRK27365,Delivered
+ORD2008 -3C92180,2023-10,Unknown,Chair,2,488.9,632 Main Road,Cash,TRK93315,Delivered
+ORD2008 -0C25918,2023-08,Unknown,Laptop,5,133.39,203 Main Road,Credit CarD,TRK66473,Delivered
+ORD2008 -0C90363,2024-06,Unknown,Chair,5,608.91,200 Main Road,Gift Card,TRK21534,Pending
+ORD2008 -2C43867,2024-07,Unknown,Tablet,1,524.06,269 Main Road,Debit Card,TRK97319,Pending
+ORD2008 -0C73873,2023-06,Unknown,Desk,2,330.69,393 Main Road,Online,TRK56423,Cancelled
+ORD2008 -0C56622,2025-04,Unknown,Phone,2,547.67,932 Main Road,Gift Card,TRK86373,Shipped
+ORD20088-1C85074,2025-03,Unknown,Laptop,4,233.7,506 Main Road,Online,TRK63133,Shipped
+ORD20088-0C59579,2023-01,Unknown,Tablet,2,448.85,386 Main Road,Unknown,TRK48000,Pending
+ORD20088-2C43335,2025-06,Unknown,Phone,2,274.12,533 Main Road,Cash,TRK91848,Delivered
+ORD20088-1C43595,2025-05,Unknown,Printer,5,561.48,451 Main Road,Online,TRK25317,Delivered
+ORD20088-1C71471,2024-05,Unknown,Chair,1,595.54,817 Main Road,Gift Card,TRK52137,Shipped
+ORD20088-0C61090,2024-04,Unknown,Laptop,4,515.59,387 Main Road,Unknown,TRK36388,Shipped
+ORD20088-2C29620,2023-10,Unknown,Phone,1,460.13,792 Main Road,Unknown,TRK22046,Returned
+ORD20088-1C67932,2024-12,Unknown,Chair,3,171.66,857 Main Road,Debit Card,TRK88547,Delivered
+ORD20088-2C14427,2024-07,Unknown,Laptop,2,266.95,833 Main Road,Unknown,TRK58024,Pending
+ORD20088-2C36725,2024-10,Unknown,Monitor,5,650.72,350 Main Road,Unknown,TRK16808,Cancelled
+ORD20089-1C51921,2023-08,Unknown,Laptop,3,439.53,943 Main Road,Debit Card,TRK85741,Pending
+ORD20089-1C36534,2023-11,Unknown,Monitor,3,654.54,918 Main Road,Cash,TRK38952,Returned
+ORD20089-0C72043,2024-06,Unknown,Desk,1,394.53,480 Main Road,Cash,TRK40896,Shipped
+ORD20089-2C99533,2023-03,Unknown,Monitor,1,678.01,696 Main Road,Cash,TRK55701,Pending
+ORD20089-2C90852,2023-05,Unknown,Tablet,3,575.01,852 Main Road,Online,TRK37551,Cancelled
+ORD20089-0C81882,2023-11,Unknown,Chair,3,154.64,832 Main Road,Debit Card,TRK62371,Pending
+ORD20089-1C85466,2024-10,Unknown,Desk,3,147.29,102 Main Road,Gift Card,TRK66764,Shipped
+ORD20089-0C87995,2024-09,Unknown,Laptop,4,481.48,358 Main Road,Gift Card,TRK38730,Delivered
+ORD20089-0C44619,2025-03,Unknown,Monitor,3,158.37,742 Main Road,Cash,TRK66662,Shipped
+ORD20089-2C99904,2025-04,Unknown,Printer,2,323.37,552 Main Road,Online,TRK83843,Pending
+ORD20090-0C52342,2025-02,Unknown,Laptop,5,73.83,991 Main Road,Debit Card,TRK67342,Pending
+ORD20090-2C44277,2024-04,Unknown,Tablet,1,458.63,839 Main Road,Debit Card,TRK79321,Returned
+ORD20090-1C61162,2024-07,Unknown,Monitor,4,180.25,813 Main Road,Debit Card,TRK76712,Cancelled
+ORD20090-1C80868,2023-05,Unknown,Monitor,3,473.49,205 Main Road,Unknown,TRK56186,Pending
+ORD20090-0C16693,2025-02,Unknown,Monitor,4,237.43,262 Main Road,Cash,TRK41146,Cancelled
+ORD20090-2C67818,2023-11,Unknown,Laptop,1,442.39,101 Main Road,Gift Card,TRK81978,Pending
+ORD20090-0C49938,2024-09,Unknown,Monitor,1,62.12,141 Main Road,Cash,TRK80175,Returned
+ORD20090-0C90898,2024-08,Unknown,Desk,5,298.39,583 Main Road,Gift Card,TRK52935,Cancelled
+ORD20090-0C35117,2025-05,Unknown,Desk,2,697.93,332 Main Road,Unknown,TRK27155,Cancelled
+ORD20090-2C60203,2024-05,Unknown,Tablet,2,291.85,569 Main Road,Cash,TRK76525,Shipped
+ORD2009 -3C36174,2024-05,Unknown,Printer,3,308.98,348 Main Road,Cash,TRK26397,Delivered
+ORD2009 -1C80872,2024-08,Unknown,Desk,5,396.86,593 Main Road,Cash,TRK43967,Cancelled
+ORD2009 -2C67604,2024-01,Unknown,Desk,2,139.69,318 Main Road,Online,TRK85545,Returned
+ORD2009 -1C45599,2023-02,Unknown,Printer,5,475.95,505 Main Road,Unknown,TRK62277,Returned
+ORD2009 -1C70352,2025-02,Unknown,Desk,1,626.6,955 Main Road,Gift Card,TRK51589,Returned
+ORD2009 -1C20643,2024-02,Unknown,Laptop,4,502.99,939 Main Road,Debit Card,TRK30736,Shipped
+ORD2009 -2C35669,2024-06,Unknown,Printer,5,578.83,165 Main Road,Cash,TRK13928,Returned
+ORD2009 -2C65524,2025-01,Unknown,Laptop,5,383.82,836 Main Road,Unknown,TRK19315,Returned
+ORD2009 -2C74359,2025-06,Unknown,Laptop,5,368.25,706 Main Road,Online,TRK18250,Delivered
+ORD2009 -0C92086,2025-02,Unknown,Printer,2,374.6,187 Main Road,Online,TRK23357,Shipped
+ORD2009 -1C26137,2025-03,Unknown,Tablet,2,428.09,978 Main Road,Unknown,TRK98110,Returned
+ORD2009 -2C90573,2023-07,Unknown,Tablet,1,438.93,144 Main Road,Gift Card,TRK90075,Cancelled
+ORD2009 -1C81857,2024-06,Unknown,Desk,2,563.82,487 Main Road,Unknown,TRK79737,Pending
+ORD2009 -1C91582,2023-02,Unknown,Printer,3,649.93,836 Main Road,Unknown,TRK99938,Pending
+ORD2009 -2C81319,2025-03,Unknown,Printer,5,268.43,991 Main Road,Cash,TRK55330,Returned
+ORD2009 -2C78500,2024-12,Unknown,Monitor,5,502.47,304 Main Road,Online,TRK97460,Shipped
+ORD2009 -2C67533,2024-03,Unknown,Desk,1,26.95,672 Main Road,Cash,TRK14566,Delivered
+ORD2009 -1C35566,2023-02,Unknown,Laptop,4,64.69,638 Main Road,Debit Card,TRK10003,Shipped
+ORD2009 -0C77166,2024-05,Unknown,Laptop,3,247.11,821 Main Road,Debit Card,TRK18896,Returned
+ORD2009 -1C67936,2024-10,Unknown,Tablet,2,536.25,553 Main Road,Debit Card,TRK71803,Pending
+ORD2009 -1C59554,2024-12,Unknown,Phone,2,456.04,382 Main Road,Debit Card,TRK28182,Returned
+ORD2009 -0C14005,2024-01,Unknown,Printer,2,40.23,623 Main Road,Unknown,TRK87567,Cancelled
+ORD2009 -2C26118,2023-03,Unknown,Laptop,2,72.39,168 Main Road,Online,TRK15334,Delivered
+ORD2009 -2C59685,2023-01,Unknown,Monitor,2,394.16,255 Main Road,Online,TRK43718,Shipped
+ORD2009 -0C40304,2025-06,Unknown,Laptop,4,119.84,692 Main Road,Gift Card,TRK85790,Shipped
+ORD2009 -2C39593,2023-11,Unknown,Phone,3,692.71,398 Main Road,Credit CarD,TRK62405,Delivered
+ORD2009 -1C50612,2024-01,Unknown,Chair,4,56.66,737 Main Road,Online,TRK44140,Delivered
+ORD2009 -1C39791,2024-01,Unknown,Chair,2,298.53,536 Main Road,Debit Card,TRK46221,Cancelled
+ORD2009 -1C39017,2023-07,Unknown,Chair,3,331.46,696 Main Road,Unknown,TRK91155,Cancelled
+ORD2009 -1C48510,2025-04,Unknown,Laptop,2,521.4,212 Main Road,Cash,TRK53152,Delivered
+ORD20094-2C74003,2023-03,Unknown,Printer,4,305.32,679 Main Road,Online,TRK91525,Cancelled
+ORD20094-1C91155,2023-07,Unknown,Printer,5,111.7,599 Main Road,Unknown,TRK82162,Cancelled
+ORD20094-2C17591,2023-09,Unknown,Tablet,1,479.76,882 Main Road,Unknown,TRK56070,Pending
+ORD20094-2C43330,2023-12,Unknown,Monitor,3,193.49,355 Main Road,Gift Card,TRK71594,Returned
+ORD20094-1C32687,2024-12,Unknown,Laptop,2,426.22,448 Main Road,Online,TRK98284,Delivered
+ORD20094-2C79722,2023-08,Unknown,Tablet,5,276.44,619 Main Road,Gift Card,TRK29976,Shipped
+ORD20094-0C65021,2024-05,Unknown,Phone,2,404.96,546 Main Road,Cash,TRK20626,Shipped
+ORD20094-0C85520,2023-09,Unknown,Phone,4,465.66,119 Main Road,Online,TRK65994,Returned
+ORD20094-2C94569,2024-06,Unknown,Phone,2,594.07,739 Main Road,Gift Card,TRK79269,Cancelled
+ORD20094-0C55778,2023-11,Unknown,Desk,5,110.38,319 Main Road,Cash,TRK93797,Pending
+ORD2009 -3C19722,2024-05,Unknown,Laptop,1,596.24,891 Main Road,Unknown,TRK78094,Returned
+ORD2009 -2C74928,2024-07,Unknown,Printer,2,306.24,589 Main Road,Online,TRK39845,Returned
+ORD2009 -2C49111,2025-02,Unknown,Monitor,3,503.39,225 Main Road,Online,TRK45303,Pending
+ORD2009 -0C43721,2023-02,Unknown,Phone,1,131.61,971 Main Road,Cash,TRK89392,Shipped
+ORD2009 -2C68609,2024-10,Unknown,Chair,3,443.44,240 Main Road,Gift Card,TRK58273,Shipped
+ORD2009 -2C82068,2023-01,Unknown,Chair,1,408.13,164 Main Road,Gift Card,TRK25779,Shipped
+ORD2009 -1C21191,2024-04,Unknown,Phone,2,160.98,381 Main Road,Debit Card,TRK86246,Delivered
+ORD2009 -1C73575,2023-01,Unknown,Monitor,5,643.89,851 Main Road,Cash,TRK23387,Returned
+ORD2009 -1C82685,2023-05,Unknown,Desk,3,158.66,537 Main Road,Gift Card,TRK70184,Delivered
+ORD2009 -1C73996,2024-04,Unknown,Tablet,2,143.82,856 Main Road,Unknown,TRK74579,Returned
+ORD2009 -1C87687,2023-12,Unknown,Laptop,3,379.07,312 Main Road,Gift Card,TRK60383,Pending
+ORD2009 -1C55464,2024-11,Unknown,Phone,1,601.36,532 Main Road,Online,TRK81178,Shipped
+ORD2009 -0C12459,2024-09,Unknown,Phone,2,142.08,838 Main Road,Gift Card,TRK30674,Delivered
+ORD2009 -1C88075,2024-03,Unknown,Chair,5,530.34,970 Main Road,Online,TRK42832,Shipped
+ORD2009 -2C18583,2023-08,Unknown,Phone,5,364.42,778 Main Road,Unknown,TRK43084,Cancelled
+ORD2009 -1C70412,2025-06,Unknown,Laptop,4,578.28,791 Main Road,Gift Card,TRK22192,Cancelled
+ORD2009 -2C58503,2025-05,Unknown,Monitor,5,280.52,290 Main Road,Unknown,TRK12981,Cancelled
+ORD2009 -0C52879,2025-05,Unknown,Tablet,5,638.92,502 Main Road,Unknown,TRK67403,Returned
+ORD2009 -0C67870,2024-02,Unknown,Monitor,4,412.2,664 Main Road,Unknown,TRK72602,Shipped
+ORD2009 -0C19439,2025-06,Unknown,Desk,1,440.34,675 Main Road,Gift Card,TRK25383,Shipped
+ORD2009 -0C72664,2024-09,Unknown,Desk,1,627.15,241 Main Road,Cash,TRK86694,Delivered
+ORD2009 -2C32650,2024-05,Unknown,Monitor,2,605.26,934 Main Road,Cash,TRK66648,Cancelled
+ORD2009 -0C66438,2024-06,Unknown,Laptop,1,90.27,816 Main Road,Cash,TRK32035,Delivered
+ORD2009 -0C70010,2025-06,Unknown,Desk,5,230.77,141 Main Road,Online,TRK50594,Pending
+ORD2009 -2C30722,2023-09,Unknown,Desk,5,266.78,274 Main Road,Gift Card,TRK52088,Cancelled
+ORD2009 -1C70529,2023-05,Unknown,Desk,1,105.92,974 Main Road,Gift Card,TRK82165,Returned
+ORD2009 -0C18984,2024-04,Unknown,Tablet,3,589.3,650 Main Road,Unknown,TRK49298,Returned
+ORD2009 -2C85841,2023-01,Unknown,Chair,4,649.47,608 Main Road,Cash,TRK99820,Pending
+ORD2009 -2C41508,2024-06,Unknown,Printer,4,107.49,993 Main Road,Cash,TRK61047,Delivered
+ORD2009 -3C75018,2023-05,Unknown,Monitor,3,669.06,299 Main Road,Cash,TRK51794,Delivered
+ORD20098-1C84320,2023-10,Unknown,Chair,3,69.65,107 Main Road,Cash,TRK81093,Delivered
+ORD20098-2C12609,2023-11,Unknown,Phone,4,136.83,490 Main Road,Debit Card,TRK56379,Pending
+ORD20098-0C64935,2024-09,Unknown,Monitor,1,304.11,707 Main Road,Gift Card,TRK42969,Shipped
+ORD20098-2C67528,2024-11,Unknown,Monitor,4,296.28,110 Main Road,Gift Card,TRK60865,Shipped
+ORD20098-2C44176,2025-02,Unknown,Desk,1,77.64,706 Main Road,Unknown,TRK68704,Shipped
+ORD20098-2C92788,2024-07,Unknown,Desk,1,243.71,948 Main Road,Gift Card,TRK83835,Delivered
+ORD20098-0C69213,2024-09,Unknown,Laptop,4,644.96,533 Main Road,Unknown,TRK67837,Pending
+ORD20098-0C67387,2025-06,Unknown,Phone,5,283.73,436 Main Road,Gift Card,TRK54120,Pending
+ORD20098-0C90318,2025-02,Unknown,Desk,2,629.56,818 Main Road,Gift Card,TRK52765,Cancelled
+ORD20098-2C49995,2023-03,Unknown,Laptop,4,246.11,559 Main Road,Unknown,TRK33212,Pending
+ORD20099-1C52313,2023-11,Unknown,Phone,2,418.26,913 Main Road,Debit Card,TRK67368,Pending
+ORD20099-0C10211,2024-05,Unknown,Desk,5,127.18,598 Main Road,Debit Card,TRK68938,Cancelled
+ORD20099-2C97907,2024-08,Unknown,Printer,3,586.21,933 Main Road,Gift Card,TRK89637,Pending
+ORD20099-0C61384,2024-04,Unknown,Monitor,3,267.45,576 Main Road,Gift Card,TRK33323,Delivered
+ORD20099-2C27613,2024-06,Unknown,Tablet,4,615.65,971 Main Road,Debit Card,TRK63701,Delivered
+ORD20099-1C99271,2023-11,Unknown,Monitor,2,113.29,959 Main Road,Cash,TRK87832,Pending
+ORD20099-2C28648,2024-04,Unknown,Monitor,4,473.86,101 Main Road,Debit Card,TRK92240,Delivered
+ORD20099-2C26210,2023-11,Unknown,Laptop,3,444.75,805 Main Road,Cash,TRK40616,Delivered
+ORD20099-1C90350,2023-05,Unknown,Phone,2,183.67,783 Main Road,Debit Card,TRK22824,Cancelled
+ORD20099-2C61957,2023-12,Unknown,Printer,1,483.38,652 Main Road,Cash,TRK43983,Pending
+ORD20100-2C90132,2023-06,Unknown,Printer,5,260.93,582 Main Road,Online,TRK52664,Delivered
+ORD20100-0C31371,2023-12,Unknown,Printer,2,253.68,122 Main Road,Gift Card,TRK19554,Shipped
+ORD20100-1C83911,2025-06,Unknown,Tablet,4,699.88,944 Main Road,Cash,TRK33188,Pending
+ORD20100-1C84700,2023-01,Unknown,Printer,5,319.97,582 Main Road,Cash,TRK14706,Shipped
+ORD20100-0C87529,2025-06,Unknown,Chair,4,246.91,296 Main Road,Online,TRK15739,Pending
+ORD20100-0C38065,2023-03,Unknown,Printer,3,392.85,426 Main Road,Unknown,TRK11448,Returned
+ORD20100-2C27435,2024-05,Unknown,Tablet,5,420.98,860 Main Road,Cash,TRK91458,Delivered
+ORD20100-2C46651,2024-03,Unknown,Monitor,2,73.26,839 Main Road,Cash,TRK60444,Pending
+ORD20100-1C62557,2023-01,Unknown,Monitor,3,410.88,257 Main Road,Cash,TRK12742,Delivered
+ORD20100-0C54494,2023-09,Unknown,Tablet,2,176.46,696 Main Road,Credit CarD,TRK95958,Delivered
+ORD2010 -3C33729,2023-03,Unknown,Monitor,3,659.57,533 Main Road,Unknown,TRK35649,Cancelled
+ORD2010 -0C47823,2024-12,Unknown,Phone,2,478.36,654 Main Road,Online,TRK22271,Shipped
+ORD2010 -0C84570,2024-12,Unknown,Printer,4,30.05,301 Main Road,Online,TRK12551,Returned
+ORD2010 -2C91123,2025-04,Unknown,Laptop,4,300.56,842 Main Road,Cash,TRK49568,Cancelled
+ORD2010 -0C92548,2024-02,Unknown,Tablet,5,226.45,160 Main Road,Debit Card,TRK21682,Returned
+ORD2010 -2C97454,2024-01,Unknown,Printer,2,349.4,892 Main Road,Online,TRK73249,Shipped
+ORD2010 -2C20257,2023-12,Unknown,Tablet,5,268.78,669 Main Road,Debit Card,TRK62135,Delivered
+ORD2010 -2C51694,2024-08,Unknown,Chair,2,680.85,953 Main Road,Gift Card,TRK83122,Delivered
+ORD2010 -0C77499,2023-07,Unknown,Laptop,3,182.48,209 Main Road,Cash,TRK20703,Delivered
+ORD2010 -0C28386,2024-04,Unknown,Desk,1,277.09,293 Main Road,Cash,TRK32954,Returned
+ORD2010 -2C50211,2024-04,Unknown,Tablet,2,26.5,312 Main Road,Online,TRK47787,Delivered
+ORD2010 -2C74519,2023-10,Unknown,Phone,3,315.27,309 Main Road,Unknown,TRK97351,Cancelled
+ORD2010 -2C19071,2025-02,Unknown,Tablet,3,450.98,396 Main Road,Unknown,TRK66537,Shipped
+ORD2010 -2C65251,2024-09,Unknown,Laptop,5,233.67,291 Main Road,Cash,TRK32059,Shipped
+ORD2010 -2C90612,2024-01,Unknown,Chair,3,367.75,731 Main Road,Cash,TRK93022,Pending
+ORD2010 -1C28406,2025-05,Unknown,Chair,1,23.53,174 Main Road,Gift Card,TRK98841,Delivered
+ORD2010 -0C55454,2023-05,Unknown,Monitor,1,677.48,807 Main Road,Online,TRK13281,Delivered
+ORD2010 -2C93467,2024-05,Unknown,Laptop,4,554.83,983 Main Road,Cash,TRK77377,Returned
+ORD2010 -1C60042,2023-02,Unknown,Desk,4,440.31,610 Main Road,Cash,TRK84651,Cancelled
+ORD2010 -0C44733,2025-03,Unknown,Desk,1,87.06,851 Main Road,Unknown,TRK41500,Shipped
+ORD2010 -0C61773,2023-10,Unknown,Phone,4,245.28,176 Main Road,Credit CarD,TRK12936,Delivered
+ORD2010 -2C59183,2023-02,Unknown,Phone,5,664.51,136 Main Road,Debit Card,TRK18129,Pending
+ORD2010 -2C26188,2023-04,Unknown,Chair,1,618.68,990 Main Road,Online,TRK61634,Delivered
+ORD2010 -2C20338,2024-12,Unknown,Monitor,1,370.85,331 Main Road,Gift Card,TRK30654,Delivered
+ORD2010 -1C84524,2024-06,Unknown,Printer,4,517.98,766 Main Road,Cash,TRK76751,Cancelled
+ORD2010 -1C70315,2023-11,Unknown,Laptop,4,506.11,911 Main Road,Cash,TRK97732,Cancelled
+ORD2010 -3C98278,2024-05,Unknown,Phone,3,413.83,552 Main Road,Gift Card,TRK49684,Shipped
+ORD2010 -1C32347,2023-12,Unknown,Printer,1,249.81,408 Main Road,Cash,TRK54073,Pending
+ORD2010 -1C77961,2025-03,Unknown,Tablet,3,362.53,422 Main Road,Debit Card,TRK28969,Returned
+ORD2010 -2C49137,2025-06,Unknown,Desk,2,299.23,177 Main Road,Unknown,TRK79362,Cancelled
+ORD20104-1C13169,2023-11,Unknown,Tablet,1,536.07,932 Main Road,Debit Card,TRK66288,Delivered
+ORD20104-1C21167,2023-02,Unknown,Monitor,4,558.9,948 Main Road,Gift Card,TRK97737,Shipped
+ORD20104-0C59724,2024-12,Unknown,Tablet,2,409.75,414 Main Road,Debit Card,TRK67878,Shipped
+ORD20104-1C43965,2025-01,Unknown,Tablet,2,179.96,675 Main Road,Gift Card,TRK94346,Shipped
+ORD20104-2C63018,2025-06,Unknown,Printer,1,38.49,215 Main Road,Credit CarD,TRK52335,Delivered
+ORD20104-2C11893,2024-09,Unknown,Laptop,5,316.4,671 Main Road,Gift Card,TRK72012,Returned
+ORD20104-0C85421,2024-10,Unknown,Tablet,3,547.15,466 Main Road,Online,TRK16524,Shipped
+ORD20104-2C81726,2023-06,Unknown,Chair,4,540.34,394 Main Road,Gift Card,TRK69872,Shipped
+ORD20104-0C57601,2024-09,Unknown,Monitor,4,73.65,889 Main Road,Debit Card,TRK21153,Shipped
+ORD20104-1C60575,2024-07,Unknown,Desk,5,391.86,587 Main Road,Unknown,TRK44468,Shipped
+ORD2010 -2C70659,2023-08,Unknown,Laptop,5,69.7,722 Main Road,Online,TRK49663,Returned
+ORD2010 -0C35043,2025-03,Unknown,Monitor,5,26.43,820 Main Road,Gift Card,TRK65097,Shipped
+ORD2010 -1C12301,2023-09,Unknown,Tablet,1,531.74,493 Main Road,Online,TRK25145,Shipped
+ORD2010 -1C32798,2024-09,Unknown,Phone,2,496.62,679 Main Road,Online,TRK37375,Pending
+ORD2010 -2C42949,2023-11,Unknown,Printer,1,660.66,447 Main Road,Debit Card,TRK46415,Delivered
+ORD2010 -2C10787,2023-10,Unknown,Monitor,4,274.82,932 Main Road,Debit Card,TRK91512,Delivered
+ORD2010 -1C26152,2024-06,Unknown,Phone,2,486.35,790 Main Road,Online,TRK49382,Pending
+ORD2010 -2C46210,2024-09,Unknown,Laptop,3,428.88,535 Main Road,Debit Card,TRK81611,Shipped
+ORD2010 -0C32943,2023-09,Unknown,Desk,2,412.14,127 Main Road,Unknown,TRK26949,Returned
+ORD2010 -2C73629,2024-09,Unknown,Desk,1,265.64,601 Main Road,Unknown,TRK11492,Returned
+ORD2010 -0C38024,2024-05,Unknown,Tablet,2,273.43,824 Main Road,Cash,TRK93370,Shipped
+ORD2010 -2C25445,2025-01,Unknown,Laptop,5,131.7,830 Main Road,Cash,TRK12402,Shipped
+ORD2010 -2C13501,2023-08,Unknown,Chair,5,85.52,301 Main Road,Gift Card,TRK65149,Cancelled
+ORD2010 -1C42108,2024-06,Unknown,Desk,2,320.68,336 Main Road,Unknown,TRK58407,Shipped
+ORD2010 -1C32121,2025-02,Unknown,Laptop,4,198.81,654 Main Road,Cash,TRK96074,Returned
+ORD2010 -3C47778,2023-10,Unknown,Printer,5,666.8,488 Main Road,Debit Card,TRK79504,Delivered
+ORD2010 -2C10791,2023-12,Unknown,Desk,1,355.09,674 Main Road,Debit Card,TRK20321,Cancelled
+ORD2010 -0C78959,2023-06,Unknown,Phone,2,316.2,384 Main Road,Online,TRK37426,Returned
+ORD2010 -0C29914,2024-08,Unknown,Laptop,1,133.39,469 Main Road,Debit Card,TRK22073,Shipped
+ORD2010 -2C70506,2023-02,Unknown,Monitor,1,454.23,255 Main Road,Gift Card,TRK12518,Returned
+ORD2010 -0C46873,2024-09,Unknown,Desk,4,491.29,496 Main Road,Debit Card,TRK10926,Pending
+ORD2010 -2C94037,2025-06,Unknown,Phone,2,255.14,216 Main Road,Cash,TRK47536,Shipped
+ORD2010 -2C88644,2023-02,Unknown,Monitor,1,392.61,977 Main Road,Gift Card,TRK14900,Cancelled
+ORD2010 -1C69471,2024-10,Unknown,Tablet,4,362.06,294 Main Road,Debit Card,TRK11107,Returned
+ORD2010 -1C21437,2024-05,Unknown,Phone,1,222.73,120 Main Road,Online,TRK81624,Returned
+ORD2010 -3C40949,2024-08,Unknown,Monitor,2,552.63,609 Main Road,Debit Card,TRK43066,Delivered
+ORD2010 -0C99116,2023-05,Unknown,Laptop,4,686.61,176 Main Road,Cash,TRK52711,Shipped
+ORD2010 -0C57861,2025-03,Unknown,Printer,3,305.16,115 Main Road,Unknown,TRK47775,Cancelled
+ORD2010 -1C62627,2023-03,Unknown,Desk,1,41.09,881 Main Road,Online,TRK90060,Returned
+ORD2010 -2C89979,2024-06,Unknown,Phone,5,0.0,144 Main Road,Gift Card,TRK99055,Delivered
+ORD20108-2C70613,2023-01,Unknown,Laptop,5,464.74,438 Main Road,Gift Card,TRK33140,Delivered
+ORD20108-2C55636,2023-04,Unknown,Monitor,4,425.6,494 Main Road,Unknown,TRK85897,Pending
+ORD20108-0C96595,2023-10,Unknown,Chair,3,573.22,177 Main Road,Debit Card,TRK59779,Pending
+ORD20108-0C68508,2024-07,Unknown,Chair,1,123.28,895 Main Road,Credit CarD,TRK98960,Delivered
+ORD20108-0C45175,2023-01,Unknown,Phone,1,70.82,128 Main Road,Gift Card,TRK41792,Pending
+ORD20108-2C28049,2023-05,Unknown,Printer,2,646.69,404 Main Road,Debit Card,TRK91426,Shipped
+ORD20108-2C46967,2023-12,Unknown,Tablet,2,513.42,401 Main Road,Online,TRK91439,Pending
+ORD20108-2C84134,2025-03,Unknown,Laptop,4,693.07,530 Main Road,Online,TRK48659,Shipped
+ORD20108-3C49831,2023-11,Unknown,Desk,3,491.43,213 Main Road,Gift Card,TRK21232,Shipped
+ORD20108-1C13324,2025-03,Unknown,Tablet,2,599.74,440 Main Road,Gift Card,TRK66967,Shipped
+ORD20109-2C61225,2023-02,Unknown,Monitor,2,650.25,996 Main Road,Gift Card,TRK37022,Returned
+ORD20109-0C16400,2024-10,Unknown,Laptop,3,209.48,123 Main Road,Debit Card,TRK57771,Pending
+ORD20109-2C38642,2023-08,Unknown,Laptop,5,209.2,930 Main Road,Debit Card,TRK47744,Delivered
+ORD20109-0C86773,2023-06,Unknown,Phone,4,197.36,557 Main Road,Gift Card,TRK22612,Returned
+ORD20109-2C66093,2023-06,Unknown,Printer,4,648.91,615 Main Road,Unknown,TRK54950,Shipped
+ORD20109-2C33051,2024-04,Unknown,Phone,2,441.54,397 Main Road,Online,TRK92929,Delivered
+ORD20109-0C18169,2025-05,Unknown,Tablet,2,464.92,782 Main Road,Debit Card,TRK49482,Returned
+ORD20109-2C81370,2024-12,Unknown,Monitor,5,506.45,344 Main Road,Gift Card,TRK99682,Shipped
+ORD20109-1C91103,2023-06,Unknown,Monitor,4,255.86,155 Main Road,Credit CarD,TRK91653,Delivered
+ORD20109-1C21953,2024-09,Unknown,Laptop,2,125.23,272 Main Road,Cash,TRK60774,Cancelled
+ORD20110-1C15146,2023-08,Unknown,Laptop,5,38.11,428 Main Road,Debit Card,TRK79790,Cancelled
+ORD20110-0C43546,2025-06,Unknown,Monitor,3,161.97,904 Main Road,Cash,TRK85871,Pending
+ORD20110-0C98474,2024-06,Unknown,Chair,4,347.17,997 Main Road,Debit Card,TRK86192,Shipped
+ORD20110-2C90292,2023-04,Unknown,Laptop,4,276.32,129 Main Road,Online,TRK26270,Delivered
+ORD20110-2C17075,2024-07,Unknown,Tablet,4,314.76,850 Main Road,Online,TRK63547,Shipped
+ORD20110-0C12487,2024-01,Unknown,Tablet,3,475.69,884 Main Road,Gift Card,TRK23324,Cancelled
+ORD20110-1C34555,2023-03,Unknown,Chair,1,372.8,903 Main Road,Cash,TRK72859,Cancelled
+ORD20110-3C25110,2025-06,Unknown,Tablet,2,63.21,282 Main Road,Online,TRK80963,Cancelled
+ORD20110-2C35136,2023-03,Unknown,Laptop,1,634.94,462 Main Road,Online,TRK49753,Cancelled
+ORD20110-0C62277,2024-04,Unknown,Printer,4,77.47,474 Main Road,Gift Card,TRK32026,Returned
+ORD2011 -2C12472,2024-02,Unknown,Chair,3,84.31,912 Main Road,Unknown,TRK36103,Shipped
+ORD2011 -0C24047,2023-05,Unknown,Monitor,4,234.45,362 Main Road,Online,TRK91338,Cancelled
+ORD2011 -1C76929,2023-10,Unknown,Desk,1,356.81,563 Main Road,Online,TRK80694,Delivered
+ORD2011 -1C52914,2023-03,Unknown,Desk,4,209.99,168 Main Road,Cash,TRK80819,Delivered
+ORD2011 -1C55164,2023-03,Unknown,Tablet,3,659.88,609 Main Road,Gift Card,TRK79610,Cancelled
+ORD2011 -2C70426,2025-06,Unknown,Laptop,2,336.32,562 Main Road,Online,TRK89687,Returned
+ORD2011 -1C69149,2023-10,Unknown,Printer,2,531.49,562 Main Road,Credit CarD,TRK61265,Delivered
+ORD2011 -2C78684,2024-05,Unknown,Chair,3,588.44,858 Main Road,Gift Card,TRK95779,Shipped
+ORD2011 -2C58168,2024-05,Unknown,Phone,3,251.48,359 Main Road,Unknown,TRK99102,Returned
+ORD2011 -2C99024,2024-11,Unknown,Laptop,1,684.65,250 Main Road,Credit CarD,TRK24675,Delivered
+ORD2011 -1C22919,2025-05,Unknown,Tablet,1,195.86,267 Main Road,Online,TRK82416,Pending
+ORD2011 -2C98354,2023-05,Unknown,Phone,3,50.34,393 Main Road,Gift Card,TRK43070,Returned
+ORD2011 -0C38840,2023-06,Unknown,Monitor,5,678.19,766 Main Road,Online,TRK32496,Returned
+ORD2011 -1C68936,2023-04,Unknown,Tablet,3,554.25,843 Main Road,Debit Card,TRK73163,Shipped
+ORD2011 -0C33744,2023-05,Unknown,Chair,4,576.87,888 Main Road,Gift Card,TRK40245,Returned
+ORD2011 -1C23555,2023-10,Unknown,Desk,4,408.36,156 Main Road,Gift Card,TRK67210,Cancelled
+ORD2011 -2C34337,2024-07,Unknown,Phone,5,190.11,325 Main Road,Cash,TRK36195,Delivered
+ORD2011 -1C69396,2025-03,Unknown,Printer,3,602.75,920 Main Road,Unknown,TRK33155,Shipped
+ORD2011 -1C49198,2023-08,Unknown,Monitor,3,646.79,447 Main Road,Cash,TRK10883,Cancelled
+ORD2011 -1C43911,2023-06,Unknown,Chair,4,418.71,239 Main Road,Cash,TRK37495,Pending
+ORD2011 -1C24347,2025-02,Unknown,Laptop,2,323.45,533 Main Road,Unknown,TRK27233,Returned
+ORD2011 -1C21043,2024-07,Unknown,Phone,1,694.5,195 Main Road,Unknown,TRK41691,Pending
+ORD2011 -0C58858,2024-12,Unknown,Chair,2,337.32,948 Main Road,Unknown,TRK30406,Cancelled
+ORD2011 -0C20670,2024-04,Unknown,Printer,2,467.91,432 Main Road,Gift Card,TRK76731,Returned
+ORD2011 -0C90993,2024-06,Unknown,Desk,4,38.28,950 Main Road,Debit Card,TRK53964,Cancelled
+ORD2011 -2C11473,2023-12,Unknown,Printer,2,73.41,562 Main Road,Online,TRK97793,Shipped
+ORD2011 -2C71899,2023-09,Unknown,Tablet,3,668.33,799 Main Road,Gift Card,TRK34856,Pending
+ORD2011 -2C48577,2024-07,Unknown,Printer,4,410.21,841 Main Road,Cash,TRK59911,Pending
+ORD2011 -1C13100,2023-12,Unknown,Desk,4,294.41,188 Main Road,Debit Card,TRK55565,Pending
+ORD2011 -0C70659,2025-03,Unknown,Chair,3,501.82,568 Main Road,Gift Card,TRK28290,Cancelled
+ORD20114-2C49838,2024-06,Unknown,Printer,2,552.83,904 Main Road,Unknown,TRK38297,Cancelled
+ORD20114-1C11998,2025-02,Unknown,Chair,3,498.66,382 Main Road,Cash,TRK26707,Cancelled
+ORD20114-2C23405,2024-08,Unknown,Phone,4,695.1,484 Main Road,Debit Card,TRK83678,Returned
+ORD20114-0C41132,2023-04,Unknown,Chair,1,381.61,114 Main Road,Debit Card,TRK51040,Pending
+ORD20114-1C88463,2023-02,Unknown,Desk,5,507.94,292 Main Road,Online,TRK88749,Cancelled
+ORD20114-1C28152,2025-05,Unknown,Desk,3,571.53,821 Main Road,Debit Card,TRK59642,Delivered
+ORD20114-0C36383,2024-10,Unknown,Monitor,5,421.44,286 Main Road,Cash,TRK93336,Pending
+ORD20114-0C19759,2025-01,Unknown,Chair,2,588.3,234 Main Road,Online,TRK22515,Pending
+ORD20114-2C54886,2024-06,Unknown,Phone,1,355.15,442 Main Road,Cash,TRK66241,Returned
+ORD20114-2C27305,2024-07,Unknown,Chair,2,695.29,957 Main Road,Unknown,TRK28789,Pending
+ORD2011 -2C17921,2023-02,Unknown,Desk,4,302.65,119 Main Road,Unknown,TRK79291,Cancelled
+ORD2011 -2C94381,2023-01,Unknown,Chair,2,608.04,962 Main Road,Cash,TRK69804,Cancelled
+ORD2011 -0C25162,2023-11,Unknown,Tablet,2,344.18,533 Main Road,Unknown,TRK42183,Shipped
+ORD2011 -1C98317,2024-12,Unknown,Monitor,4,696.71,276 Main Road,Debit Card,TRK37172,Shipped
+ORD2011 -1C53631,2025-06,Unknown,Monitor,3,198.63,593 Main Road,Cash,TRK67589,Pending
+ORD2011 -1C41478,2023-08,Unknown,Printer,4,534.57,667 Main Road,Credit CarD,TRK62068,Delivered
+ORD2011 -1C20512,2023-07,Unknown,Laptop,4,690.78,980 Main Road,Unknown,TRK98234,Shipped
+ORD2011 -2C25841,2024-05,Unknown,Monitor,3,301.55,242 Main Road,Debit Card,TRK21451,Delivered
+ORD2011 -2C82781,2023-04,Unknown,Monitor,4,27.42,661 Main Road,Debit Card,TRK20605,Pending
+ORD2011 -2C66112,2024-02,Unknown,Desk,4,466.7,874 Main Road,Debit Card,TRK60955,Returned
+ORD2011 -0C40466,2024-09,Unknown,Desk,1,541.64,449 Main Road,Debit Card,TRK70255,Shipped
+ORD2011 -1C32570,2023-10,Unknown,Phone,1,11.39,826 Main Road,Cash,TRK35969,Cancelled
+ORD2011 -1C29405,2025-03,Unknown,Phone,2,224.37,251 Main Road,Debit Card,TRK33125,Delivered
+ORD2011 -1C30643,2024-06,Unknown,Laptop,3,306.29,966 Main Road,Unknown,TRK19477,Returned
+ORD2011 -0C65890,2024-01,Unknown,Tablet,5,315.57,340 Main Road,Debit Card,TRK64530,Delivered
+ORD2011 -1C36992,2023-07,Unknown,Chair,3,223.79,617 Main Road,Debit Card,TRK63460,Pending
+ORD2011 -3C95568,2023-07,Unknown,Chair,3,324.47,971 Main Road,Cash,TRK37075,Delivered
+ORD2011 -1C17966,2023-10,Unknown,Printer,2,92.87,360 Main Road,Unknown,TRK31169,Pending
+ORD2011 -0C89559,2023-04,Unknown,Laptop,2,331.42,297 Main Road,Credit CarD,TRK82838,Delivered
+ORD2011 -2C15849,2024-12,Unknown,Chair,1,525.43,643 Main Road,Cash,TRK26794,Cancelled
+ORD2011 -0C94257,2023-08,Unknown,Printer,2,697.19,762 Main Road,Cash,TRK40220,Returned
+ORD2011 -2C39911,2023-08,Unknown,Phone,4,518.4,699 Main Road,Credit CarD,TRK80431,Delivered
+ORD2011 -0C28828,2025-02,Unknown,Desk,3,131.96,745 Main Road,Unknown,TRK32550,Pending
+ORD2011 -0C82921,2024-10,Unknown,Monitor,1,208.36,703 Main Road,Online,TRK31079,Shipped
+ORD2011 -2C50159,2023-11,Unknown,Printer,3,222.34,105 Main Road,Unknown,TRK53737,Returned
+ORD2011 -1C62512,2024-09,Unknown,Printer,3,91.74,368 Main Road,Debit Card,TRK24139,Returned
+ORD2011 -1C39260,2023-08,Unknown,Tablet,2,213.83,374 Main Road,Debit Card,TRK55587,Cancelled
+ORD2011 -2C23917,2023-04,Unknown,Printer,1,127.55,433 Main Road,Cash,TRK44434,Shipped
+ORD2011 -0C65107,2024-09,Unknown,Monitor,1,70.24,456 Main Road,Unknown,TRK10261,Cancelled
+ORD2011 -0C84630,2023-01,Unknown,Laptop,5,518.55,907 Main Road,Unknown,TRK48054,Cancelled
+ORD20118-3C42235,2023-10,Unknown,Chair,4,298.36,722 Main Road,Debit Card,TRK49379,Pending
+ORD20118-2C70246,2023-07,Unknown,Desk,3,158.74,293 Main Road,Online,TRK45708,Pending
+ORD20118-1C18473,2025-06,Unknown,Chair,2,420.29,700 Main Road,Gift Card,TRK97834,Returned
+ORD20118-0C12607,2023-04,Unknown,Desk,1,281.52,460 Main Road,Gift Card,TRK83653,Shipped
+ORD20118-2C10222,2023-09,Unknown,Laptop,1,204.08,979 Main Road,Gift Card,TRK86297,Returned
+ORD20118-0C77344,2024-07,Unknown,Chair,1,343.31,777 Main Road,Gift Card,TRK20605,Returned
+ORD20118-1C65497,2023-11,Unknown,Monitor,1,163.32,676 Main Road,Cash,TRK83702,Shipped
+ORD20118-1C26340,2024-03,Unknown,Desk,2,184.6,562 Main Road,Gift Card,TRK59962,Delivered
+ORD20118-0C75619,2023-10,Unknown,Printer,2,371.29,924 Main Road,Gift Card,TRK23086,Shipped
+ORD20118-1C96136,2024-08,Unknown,Tablet,5,389.22,149 Main Road,Cash,TRK60856,Cancelled
+ORD20119-0C46886,2025-06,Unknown,Desk,3,616.39,754 Main Road,Unknown,TRK82791,Shipped
+ORD20119-1C44148,2025-02,Unknown,Desk,4,376.43,809 Main Road,Gift Card,TRK67872,Pending
+ORD20119-2C72007,2024-02,Unknown,Chair,3,432.85,999 Main Road,Online,TRK16240,Pending
+ORD20119-1C45104,2025-06,Unknown,Tablet,1,687.89,348 Main Road,Cash,TRK38559,Returned
+ORD20119-1C29885,2023-11,Unknown,Printer,3,189.44,725 Main Road,Cash,TRK62067,Pending
+ORD20119-2C21126,2024-06,Unknown,Desk,1,107.04,392 Main Road,Unknown,TRK38009,Cancelled
+ORD20119-0C20095,2024-03,Unknown,Monitor,2,662.53,778 Main Road,Online,TRK69207,Cancelled
+ORD20119-1C79674,2023-07,Unknown,Tablet,2,436.84,275 Main Road,Online,TRK88039,Delivered
+ORD20119-2C64753,2024-08,Unknown,Chair,4,262.52,509 Main Road,Debit Card,TRK71683,Cancelled
+ORD20119-1C57502,2023-06,Unknown,Tablet,4,560.58,201 Main Road,Gift Card,TRK51116,Returned
